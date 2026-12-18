@@ -1,0 +1,17 @@
+镜号,文件名,模式,生成时长,分辨率,首帧,尾帧,提示词ID,状态
+S01,ep01_S01_t01_k45p_1080p_9x16_4s.mp4,frames2video(首帧+尾帧),4s,480p→1080p,04_keyframe/S01_first_v1.png,04_keyframe/S01_last_v1.png,P01,待生成
+S02,ep01_S02_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,04_keyframe/S02_first_v1.png,—,P02,待生成
+S03,ep01_S03_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,04_keyframe/S03_first_v1.png,—,P03,待生成
+S04,ep01_S04_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,派生(KF02+IMG09),—,P04,待生成
+S05,ep01_S05_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,派生(KF03),—,P05,待生成
+S06,ep01_S06_t01_k45p_1080p_9x16_4s.mp4,frames2video(首帧+尾帧),4s,480p→1080p,04_keyframe/S06_first_v1.png,04_keyframe/S06_last_v1.png,P06,待生成
+S07,ep01_S07_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,04_keyframe/S07_first_v1.png,—,P07,待生成
+S08,ep01_S08_t01_k45p_1080p_9x16_3s.mp4,frames2video(首帧+尾帧),3s,480p→1080p,04_keyframe/S08_first_v1.png,04_keyframe/S08_last_v1.png,P08,待生成
+S09,ep01_S09_t01_k45p_1080p_9x16_3s.mp4,frames2video(首帧必备;尾帧可选),3s,480p→1080p,04_keyframe/S09_first_v1.png,可选(取S10首帧),P09,待生成
+S10,ep01_S10_t01_k45p_1080p_9x16_4s.mp4,frames2video(首帧+尾帧),4s,480p→1080p,04_keyframe/S10_first_v1.png,04_keyframe/S10_last_v1.png,P10,待生成
+S11,ep01_S11_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,派生(KF08),—,P11,待生成
+S12,ep01_S12_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,派生(KF08+IMG05),—,P12,待生成
+S13,ep01_S13_t01_k45p_1080p_9x16_4s.mp4,frames2video(首帧+尾帧),4s,480p→1080p,04_keyframe/S13_first_v1.png,04_keyframe/S13_last_v1.png,P13,待生成
+S14,ep01_S14_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧),3s,480p→1080p,派生(KF09尾帧),—,P14,待生成
+S15,ep01_S15_t01_k45p_1080p_9x16_4s.mp4,frames2video(仅首帧;尾帧可选),4s,480p→1080p,04_keyframe/S15_first_v1.png,可选(同光位),P15,待生成
+S16,ep01_S16_t01_k45p_1080p_9x16_3s.mp4,frames2video(仅首帧;text2video备选),3s,480p→1080p,派生(IMG08裁切),可选(红纸角翘起),P16,待生成
