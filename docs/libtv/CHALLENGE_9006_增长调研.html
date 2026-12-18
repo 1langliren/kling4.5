@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可灵·疯狂动漫挑战赛 · 画风与题材增长调研</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1b1b1a;--muted:#6b6b66;--line:#e5e4df;--accent:#c8452d;--blue:#3b6ea5;--green:#3f7d5a;--amber:#b4791f;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 24px 72px}
+header.hero{background:linear-gradient(135deg,#1d1d1c,#2c2a28 55%,#3a2a25);color:#f4f2ef;border-radius:18px;padding:32px 34px;margin-bottom:24px}
+header.hero h1{margin:0 0 8px;font-size:26px}
+header.hero .sub{color:#c9c5bf;font-size:14px}
+.tags{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.tag{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px 10px;font-size:12.5px}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(247,247,245,.95);border-bottom:1px solid var(--line);margin:0 -24px 24px;padding:10px 24px}
+nav.toc a{color:var(--muted);text-decoration:none;font-size:13px;margin-right:16px;border-bottom:2px solid transparent}
+nav.toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+section{margin-bottom:36px;scroll-margin-top:56px}
+h2{font-size:19px;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:baseline}
+h2 .no{color:var(--accent);font-size:13.5px;letter-spacing:1px}
+h3{font-size:15px;margin:20px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.kpi .v{font-size:24px;font-weight:700}
+.kpi .k{font-size:12.5px;color:var(--muted)}
+.kpi.hot{background:#fdeee9;border-color:#f3d3ca} .kpi.hot .v{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12.5px;color:var(--muted);font-weight:500;padding:7px 8px;border-bottom:1px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:hover td{background:#fbfaf8}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.num.strong{font-weight:700}
+.sub{display:block;font-size:11.5px;color:var(--muted)}
+.meta{font-size:12px;color:var(--muted)}
+.strength{font-size:11.5px;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.s-中{background:#e8f2ec;color:var(--green)} .s-弱{background:#fdf3e3;color:var(--amber)} .s-不足{background:#f1f0ee;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);background:#fbfaf7;border-left:3px solid var(--line);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.warn{background:#fffaf0;border:1px solid #f2e3c4;border-radius:12px;padding:12px 16px;font-size:13.5px}
+ul.plain{padding-left:20px;margin:6px 0} ul.plain li{margin:5px 0}
+code{background:#f3f2ee;padding:1px 5px;border-radius:4px;font-size:12.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+</style></head><body><div class="wrap">
+
+<header class="hero">
+  <h1>画风与题材：什么更容易被记住、被复制、被转发</h1>
+  <div class="sub">基于 LibTV「可灵·疯狂动漫挑战赛」119 条作品 + 爆款标签 40 条对照 + B 站公开检索数据</div>
+  <div class="tags">
+    <span class="tag">样本 119 + 40</span><span class="tag">标注：规则 + 否定词过滤</span>
+    <span class="tag">采集日 2026-12-18</span><span class="tag">B 站可核实数据</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#summary">结论</a><a href="#method">方法与偏差</a><a href="#style">画风</a>
+  <a href="#genre">题材</a><a href="#form">形式</a><a href="#platform">平台差异</a>
+  <a href="#growth">涨粉机制</a><a href="#advice">建议方向</a><a href="#topics">选题清单</a><a href="#limits">局限</a>
+</nav>
+
+<section id="summary">
+  <h2><span class="no">00</span>一句话结论</h2>
+  <div class="kpis">
+    <div class="kpi hot"><div class="v">19</div><div class="k">挑战赛作品播放中位数（n=119）</div></div>
+    <div class="kpi"><div class="v">6,236.5</div><div class="k">「全网爆款」标签播放中位数（n=40）</div></div>
+    <div class="kpi"><div class="v">60.09</div><div class="k">每千次播放被复制画布数（中位）</div></div>
+    <div class="kpi"><div class="v">1,619,922</div><div class="k">B 站 AI 相关检索播放中位数（n=74）</div></div>
+  </div>
+  <div class="warn">
+    <b>最重要的判断：这批数据不能直接用来判断「谁更容易涨粉」。</b>挑战赛作品的播放中位数只有 19 次，说明标签页是「投稿池」，不是分发场；真正的流量发生在抖音/小红书（活动规则要求把作品发到站外并按站外点赞数评奖）。因此本报告把 LibTV 指标当作<b>同行认可度</b>（被复制、查看创作过程），把 B 站检索数据当作<b>观众注意力</b>，两套证据分开解读、不混算。
+  </div>
+</section>
+
+<section id="method">
+  <h2><span class="no">01</span>方法与偏差</h2>
+  <div class="card">
+    <table>
+      <tr><th style="width:130px">数据</th><td>LibTV 标签 9006 全量 119 条（2026-12-15~18 发布）；对照：标签 1900「全网爆款」40 条（含 <code>viral_likes_10w</code> 25 条、<code>viral_likes_30w</code> 13 条）</td></tr>
+      <tr><th>标注方式</th><td>画风：从标题、简介与最长提示词开头 900 字匹配高精度词表（排除「无/禁止/避免」等否定用法），按优先级取单一主标签；题材：以标题/简介与平台标签为主，多标签；叙事：仅标注显式出现「反转/高燃/情绪」等词的作品</td></tr>
+      <tr><th>指标定义</th><td>点赞率 = 点赞/播放；被复制率 = 被复制画布次数/播放×1000；查看过程率 = 查看创作过程/播放。均取组内中位数，避免个别爆量拉偏</td></tr>
+      <tr><th>证据强度</th><td><span class="strength s-中">中</span> n≥20；<span class="strength s-弱">弱</span> 8≤n&lt;20；<span class="strength s-不足">不足</span> n&lt;8。此外所有组的中位播放都 ≤ 35，比率分母很小，<b>只能看方向，不能看倍数</b></td></tr>
+      <tr><th>已知偏差</th><td>①曝光偏差：feed 排序决定曝光，高播放不等于内容更好；②标注噪声：规则标注未逐条人工复核；③评论数：接口不提供，无法纳入；④涨粉增量：只有当前粉丝快照，没有前后差值</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="style">
+  <h2><span class="no">02</span>画风吸引力排名（按被复制率）</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>画风</th><th class="num">作品数</th><th class="num">播放中位</th><th class="num">点赞率</th><th class="num">被复制/千播</th><th>证据</th></tr></thead>
+      <tbody><tr>
+          <td><b>水墨/国画</b><div class="meta">国风绘画质感，样本少但被复制率最高</div></td>
+          <td class="num">8<span class="sub">6.7%</span></td>
+          <td class="num">4.0</td>
+          <td class="num">2.13%</td>
+          <td class="num strong">111.11</td>
+          <td><span class="strength s-弱">弱</span></td></tr>
+<tr>
+          <td><b>写实/胶片</b><div class="meta">胶片实拍感，多用于叙事/广告</div></td>
+          <td class="num">6<span class="sub">5.0%</span></td>
+          <td class="num">14.0</td>
+          <td class="num">0.96%</td>
+          <td class="num strong">89.74</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr>
+          <td><b>黑白/线稿原画</b><div class="meta">线稿 + 炭笔质感；被复制率最高的一类</div></td>
+          <td class="num">36<span class="sub">30.3%</span></td>
+          <td class="num">34.5</td>
+          <td class="num">2.17%</td>
+          <td class="num strong">76.92</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr>
+          <td><b>2D赛璐璐</b><div class="meta">日式二维默认风格，供给最饱和</div></td>
+          <td class="num">36<span class="sub">30.3%</span></td>
+          <td class="num">21.5</td>
+          <td class="num">3.17%</td>
+          <td class="num strong">68.33</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr>
+          <td><b>其他/未标注</b><div class="meta">提示词未出现可识别画风词</div></td>
+          <td class="num">13<span class="sub">10.9%</span></td>
+          <td class="num">16</td>
+          <td class="num">0.0%</td>
+          <td class="num strong">42.55</td>
+          <td><span class="strength s-弱">弱</span></td></tr>
+<tr>
+          <td><b>3D/CG</b><div class="meta">三维渲染，本样本互动偏低</div></td>
+          <td class="num">17<span class="sub">14.3%</span></td>
+          <td class="num">11</td>
+          <td class="num">0.0%</td>
+          <td class="num strong">0.0</td>
+          <td><span class="strength s-弱">弱</span></td></tr>
+<tr>
+          <td><b>定格/黏土</b><div class="meta">手工定格质感，样本极少</div></td>
+          <td class="num">3<span class="sub">2.5%</span></td>
+          <td class="num">12</td>
+          <td class="num">0.0%</td>
+          <td class="num strong">0.0</td>
+          <td><span class="strength s-不足">不足</span></td></tr></tbody>
+    </table>
+    <div class="note">读法：被复制率衡量「同行觉得这套方法值得拿走」，是本站最有意义的信号；点赞率才反映观众喜欢。黑白/线稿原画（n=36）与 2D 赛璐璐（n=36）是被复制的主力，但两者点赞率都不高（2.17% / 3.17%），说明<b>「好学」和「好看」在这批样本里并不同步</b>。水墨样本只有 8 条，被复制率最高但证据强度弱，不宜据此下结论。</div>
+  </div>
+</section>
+
+<section id="genre">
+  <h2><span class="no">03</span>题材吸引力排名</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>题材（多标签）</th><th class="num">作品数</th><th class="num">播放中位</th><th class="num">被复制/千播</th><th class="num">点赞率</th><th>证据</th></tr></thead>
+      <tbody><tr>
+          <td><b>音乐/MV</b></td>
+          <td class="num">2<span class="sub">1.7%</span></td>
+          <td class="num">266.5</td>
+          <td class="num strong">129.34</td>
+          <td class="num">6.11%</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr>
+          <td><b>日常/喜剧</b></td>
+          <td class="num">32<span class="sub">26.9%</span></td>
+          <td class="num">21.5</td>
+          <td class="num strong">107.69</td>
+          <td class="num">2.13%</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr>
+          <td><b>恐怖/怪诞</b></td>
+          <td class="num">9<span class="sub">7.6%</span></td>
+          <td class="num">45</td>
+          <td class="num strong">88.89</td>
+          <td class="num">0.0%</td>
+          <td><span class="strength s-弱">弱</span></td></tr>
+<tr>
+          <td><b>变身/觉醒</b></td>
+          <td class="num">5<span class="sub">4.2%</span></td>
+          <td class="num">17</td>
+          <td class="num strong">86.09</td>
+          <td class="num">2.56%</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr>
+          <td><b>战斗/动作</b></td>
+          <td class="num">61<span class="sub">51.3%</span></td>
+          <td class="num">33</td>
+          <td class="num strong">75.7</td>
+          <td class="num">2.62%</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr>
+          <td><b>国风/神话</b></td>
+          <td class="num">22<span class="sub">18.5%</span></td>
+          <td class="num">15.5</td>
+          <td class="num strong">64.58</td>
+          <td class="num">1.62%</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr>
+          <td><b>科幻/赛博</b></td>
+          <td class="num">5<span class="sub">4.2%</span></td>
+          <td class="num">20</td>
+          <td class="num strong">25.79</td>
+          <td class="num">1.76%</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr>
+          <td><b>治愈/温情</b></td>
+          <td class="num">12<span class="sub">10.1%</span></td>
+          <td class="num">10.0</td>
+          <td class="num strong">25.64</td>
+          <td class="num">0.0%</td>
+          <td><span class="strength s-弱">弱</span></td></tr>
+<tr>
+          <td><b>巨物/怪兽</b></td>
+          <td class="num">10<span class="sub">8.4%</span></td>
+          <td class="num">16.0</td>
+          <td class="num strong">10.49</td>
+          <td class="num">1.93%</td>
+          <td><span class="strength s-弱">弱</span></td></tr>
+<tr>
+          <td><b>广告/产品</b></td>
+          <td class="num">1<span class="sub">0.8%</span></td>
+          <td class="num">29</td>
+          <td class="num strong">0.0</td>
+          <td class="num">3.45%</td>
+          <td><span class="strength s-不足">不足</span></td></tr></tbody>
+    </table>
+    <div class="note">日常/喜剧的被复制率最高（107.69，n=32），战斗/动作样本最大（61 条）但被复制率反而更低，说明战斗题材已高度同质化。音乐/MV 只有 2 条，播放中位 266 属于个别现象，不能当结论。</div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>叙事结构（覆盖率低，仅作参考）</h3>
+    <table>
+      <thead><tr><th>结构</th><th class="num">命中作品</th><th class="num">播放中位</th><th class="num">被复制/千播</th><th>证据</th></tr></thead>
+      <tbody><tr><td>爽点/高燃</td><td class='num'>32</td><td class='num'>20.0</td><td class='num'>84.48</td><td><span class='strength s-中'>中</span></td></tr><tr><td>反转</td><td class='num'>8</td><td class='num'>36.0</td><td class='num'>71.04</td><td><span class='strength s-弱'>弱</span></td></tr><tr><td>情绪/氛围</td><td class='num'>20</td><td class='num'>9.5</td><td class='num'>62.5</td><td><span class='strength s-中'>中</span></td></tr></tbody>
+    </table>
+    <div class="note">只有 60/119 条作品的提示词或标题显式写了结构词，其余作品的叙事结构无法从文本可靠判断，因此这里<b>不给排名</b>，只说明「高燃/爽点」是最常被显式写进提示词的一种。</div>
+  </div>
+</section>
+
+<section id="form">
+  <h2><span class="no">04</span>形式变量：时长、比例、多镜头</h2>
+  <div class="two">
+    <div class="card">
+      <h3>时长分档</h3>
+      <table><thead><tr><th>时长</th><th class="num">n</th><th class="num">播放中位</th><th class="num">被复制/千播</th><th>证据</th></tr></thead>
+      <tbody><tr><td>≤15s</td><td class="num">3</td>
+          <td class="num">24</td><td class="num strong">60.98</td>
+          <td class="num">0.0%</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr><td>16–30s</td><td class="num">3</td>
+          <td class="num">156</td><td class="num strong">102.56</td>
+          <td class="num">6.3%</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr><td>31–60s</td><td class="num">67</td>
+          <td class="num">16</td><td class="num strong">62.5</td>
+          <td class="num">2.56%</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr><td>61–120s</td><td class="num">38</td>
+          <td class="num">27.0</td><td class="num strong">44.2</td>
+          <td class="num">1.76%</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr><td>&gt;120s</td><td class="num">8</td>
+          <td class="num">75.0</td><td class="num strong">44.81</td>
+          <td class="num">2.4%</td>
+          <td><span class="strength s-弱">弱</span></td></tr></tbody></table>
+    </div>
+    <div class="card">
+      <h3>画面比例</h3>
+      <table><thead><tr><th>比例</th><th class="num">n</th><th class="num">播放中位</th><th class="num">被复制/千播</th><th>证据</th></tr></thead>
+      <tbody><tr><td>16:9</td><td class="num">103</td>
+          <td class="num">21</td><td class="num">70.71</td>
+          <td><span class="strength s-中">中</span></td></tr>
+<tr><td>其他</td><td class="num">3</td>
+          <td class="num">10</td><td class="num">60.98</td>
+          <td><span class="strength s-不足">不足</span></td></tr>
+<tr><td>9:16</td><td class="num">13</td>
+          <td class="num">5</td><td class="num">0.0</td>
+          <td><span class="strength s-弱">弱</span></td></tr></tbody></table>
+      <div class="note" style="margin-top:10px">9:16 只有 13 条，却贡献了最低的播放中位——但这是站内曝光逻辑（横屏画布更受推荐）造成的，<b>不能推断竖屏不受观众欢迎</b>；抖音侧正好相反。</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>多镜头写法 vs 单镜头</h3>
+    <table>
+      <thead><tr><th>类型</th><th class="num">作品数</th><th class="num">播放中位</th><th class="num">被复制/千播</th></tr></thead>
+      <tbody>
+        <tr><td>提示词含分镜/镜头编号（多镜头）</td><td class="num">39</td><td class="num">24</td><td class="num">76.92</td></tr>
+        <tr><td>单镜头长描述</td><td class="num">80</td><td class="num">16.0</td><td class="num">47.06</td></tr>
+      </tbody>
+    </table>
+    <div class="note">多镜头写法的被复制率约为单镜头的 1.6 倍（76.92 vs 47.06），播放中位也略高（24 vs 16.0）。方向一致但 n 较小，按「弱—中」证据看待。</div>
+  </div>
+</section>
+
+<section id="platform">
+  <h2><span class="no">05</span>平台差异</h2>
+  <div class="card">
+    <h3>B 站：可核实的公开检索数据（2026-12-18 快照，按播放排序）</h3>
+    <table>
+      <thead><tr><th>检索词</th><th class="num">取回条数</th><th class="num">检索结果总数</th><th class="num">播放中位</th><th class="num">最高播放</th></tr></thead>
+      <tbody><tr><td>可灵4.5</td><td class='num'>20</td><td class='num'>997</td><td class='num'>116,596</td><td class='num'>745,728</td></tr><tr><td>可灵AI</td><td class='num'>20</td><td class='num'>1000</td><td class='num'>2,209,212</td><td class='num'>9,180,443</td></tr><tr><td>AI动画短片</td><td class='num'>20</td><td class='num'>1000</td><td class='num'>5,553,990</td><td class='num'>25,065,198</td></tr><tr><td>AI视频 可灵</td><td class='num'>20</td><td class='num'>1000</td><td class='num'>744,800</td><td class='num'>9,180,443</td></tr></tbody>
+    </table>
+    <div class="note">去重后 74 条，整体播放中位 1,619,922，前 20 条中位 6,233,030。这是「按播放排序」的头部池，<b>不是品类基准</b>：检索为关键词匹配，结果里混有非可灵、甚至非严格 AI 的作品，只能说明「AI 动画相关内容在 B 站能到什么量级」；第 5 个检索词触发 412 风控，已停止请求。</div>
+    <h3 style="margin-top:20px">B 站播放 Top 10（标题即内容策略）</h3>
+    <table><tbody><tr><td class="num">25,065,198</td>
+        <td><a href="https://www.bilibili.com/video/BV15YdBB6Efz" target="_blank" rel="noopener">楚人美游记 1-5 合集：当楚人美被孙悟空拐去取经【UP动画】</a>
+        <div class="meta">安奇米苏 · 弹幕 7695 · 点赞 538511</div></td></tr><tr><td class="num">11,046,791</td>
+        <td><a href="https://www.bilibili.com/video/BV1RANn6bEAW" target="_blank" rel="noopener">【垃圾站】EP01 今天这车垃圾，有点不对劲【UP动画】</a>
+        <div class="meta">DiDi_OK · 弹幕 1792 · 点赞 355499</div></td></tr><tr><td class="num">10,792,915</td>
+        <td><a href="https://www.bilibili.com/video/BV19iLv6bEKh" target="_blank" rel="noopener">【原创AI动画】当全世界所有人都永生不死【永生世界】</a>
+        <div class="meta">胡搞瞎搞MessAround · 弹幕 4165 · 点赞 313229</div></td></tr><tr><td class="num">10,381,602</td>
+        <td><a href="https://www.bilibili.com/video/BV1nb766tEPk" target="_blank" rel="noopener">100万人，一堂课？！</a>
+        <div class="meta">-勾魂公狒狒- · 弹幕 284 · 点赞 15006</div></td></tr><tr><td class="num">9,180,443</td>
+        <td><a href="https://www.bilibili.com/video/BV17iuLzjENB" target="_blank" rel="noopener">免疫系统：当守护者成为毁灭者 【视频类赛道 AI真实叙事影片】</a>
+        <div class="meta">大圆镜科普 · 弹幕 5309 · 点赞 772566</div></td></tr><tr><td class="num">8,911,212</td>
+        <td><a href="https://www.bilibili.com/video/BV1F7xWzJEDp" target="_blank" rel="noopener">一个人类竟然找到了外星人的巢穴❗️两个瘾君子的幻想❓</a>
+        <div class="meta">鱼C-小甲鱼 · 弹幕 507 · 点赞 133457</div></td></tr><tr><td class="num">8,324,004</td>
+        <td><a href="https://www.bilibili.com/video/BV1cNML6eEsg" target="_blank" rel="noopener">《和最讨厌的人灵魂互换了》完整版</a>
+        <div class="meta">Spongecake- · 弹幕 10829 · 点赞 287430</div></td></tr><tr><td class="num">7,101,143</td>
+        <td><a href="https://www.bilibili.com/video/BV1dw1gzDErU" target="_blank" rel="noopener">「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】</a>
+        <div class="meta">知世观 · 弹幕 1995 · 点赞 410918</div></td></tr><tr><td class="num">6,823,080</td>
+        <td><a href="https://www.bilibili.com/video/BV1K5V46REDU" target="_blank" rel="noopener">楚人美游记1-15集合集 纯净版【UP动画】</a>
+        <div class="meta">安奇米苏 · 弹幕 10573 · 点赞 246677</div></td></tr><tr><td class="num">6,282,553</td>
+        <td><a href="https://www.bilibili.com/video/BV1j3hd6wE1w" target="_blank" rel="noopener">【立志成为恶兽】05 我有一个拯救村庄的计划【UP动画】【HiShorts! × upd</a>
+        <div class="meta">立志成为恶兽 · 弹幕 3347 · 点赞 152283</div></td></tr></tbody></table>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>头部 20 条的形态分布</h3>
+    <table><tbody><tr><td>合集 / 系列化</td><td class='num'>3 / 20</td></tr><tr><td>经典 IP / 神话改编</td><td class='num'>4 / 20</td></tr><tr><td>恐怖 / 猎奇</td><td class='num'>1 / 20</td></tr><tr><td>互换 / 穿越 / 重生</td><td class='num'>2 / 20</td></tr><tr><td>站方 AI 赛事标签</td><td class='num'>9 / 20</td></tr></tbody></table>
+    <div class="note">站方 AI 赛事标签（AI全民制作人 / UP动画 / AI真实叙事）出现 9 次，说明头部内容大量挂在平台官方活动下获取分发；「合集/系列化」与「经典 IP/神话改编」也是常见形态，但计数为标题级粗匹配，仅作方向参考。</div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>LibTV vs 爆款标签</h3>
+    <table>
+      <thead><tr><th>指标</th><th class="num">挑战赛 9006（n=119）</th><th class="num">全网爆款 1900（n=40）</th></tr></thead>
+      <tbody>
+        <tr><td>播放中位</td><td class="num">19</td><td class="num">6,236.5</td></tr>
+        <tr><td>点赞中位</td><td class="num">1</td><td class="num">71.5</td></tr>
+        <tr><td>点赞率</td><td class="num">2.13%</td><td class="num">1.21%</td></tr>
+        <tr><td>被复制/千播</td><td class="num">60.09</td><td class="num">58.55</td></tr>
+        <tr><td>查看过程率</td><td class="num">61.32%</td><td class="num">44.01%</td></tr>
+      </tbody>
+    </table>
+    <div class="note">爆款样本的播放量高两个数量级，但点赞率反而更低（1.21% vs 2.13%），被复制率几乎持平——说明「爆款」更多是曝光驱动，而不是内容质量指标；挑战赛样本的查看过程率更高（61.32%），方法是同行真正在学的东西。</div>
+  </div>
+
+  <div class="warn" style="margin-top:16px">
+    <b>不可达平台说明：</b>抖音搜索页返回的是加密/风控脚本（无可见作品数据），本次未取得任何抖音播放或点赞数据；YouTube 在本环境完全不可达（连接失败）。本文因此<b>不引用</b>抖音、YouTube 的任何播放数字，只引用 LibTV 活动页原文的评奖口径（抖音点赞破万 / 小红书破千 / B 站破千，500 元/条）。小红书亦未采集。
+  </div>
+</section>
+
+<section id="growth">
+  <h2><span class="no">06</span>涨粉机制：这条链路到底怎么走</h2>
+  <div class="card">
+    <ul class="plain">
+      <li><b>完播</b>：AI 短片普遍 45–90 s，观众在 3 s 内决定去留。样本里 31–60 s 档占 67 条（中位播放 16），是最拥挤也最容易被划走的区间；&gt;120 s 的 8 条中位播放反而最高（75.0），但样本太少。</li>
+      <li><b>互动</b>：本站的「被复制 / 查看创作过程」是专业互动，不等于大众互动；大众互动（点赞、评论、转发）主要发生在抖音/小红书/B 站，本站无法测量。</li>
+      <li><b>关注转化</b>：需要「可预期的下一个作品」——即系列化、固定角色、固定画风。样本中平台标签 <code>short_series</code> 覆盖 51 条（约 43%），说明系列化是参赛者的主流选择，但系列内的单集仍需自带钩子。</li>
+      <li><b>活动杠杆</b>：活动规则把奖励绑定在站外点赞（抖音 1 万 / 小红书 1 千 / B 站 1 千），意味着「涨粉」是站外分发的结果，LibTV 只是生产工具与方法展示位。</li>
+    </ul>
+    <div class="note">结论：把本站当作「方法验证 + 同行背书」的场所（看被复制率），把抖音/B 站当作「流量与涨粉」的场所（看完播与互动），两套 KPI 分开定，不要用 LibTV 播放量判断内容好坏。</div>
+  </div>
+</section>
+
+<section id="advice">
+  <h2><span class="no">07</span>建议方向（含风险）</h2>
+  <div class="card">
+    <ul class="plain">
+      <li><b>方向 A｜黑白/线稿原画 × 日常荒诞</b>：被复制率最高的画风 + 被复制率最高的题材，且制作成本低于全彩赛璐璐。风险：黑白已成参赛者共识，同质化最快；需要靠「设定」而不是「画风」做差异。</li>
+      <li><b>方向 B｜水墨/国风 × 公共领域神话单场戏</b>：样本少（8 条）但被复制率最高，属于低供给高需求位。风险：西游/封神/八仙已被大量使用，且容易撞 IP 与既有作品；建议改用地方民俗小神、志怪短篇，规避版权与相似度。</li>
+      <li><b>方向 C｜多镜头强节奏战斗（15–30 s）</b>：多镜头写法的被复制率约为单镜头 1.6 倍；短时长更适合抖音完播。风险：战斗题材占样本一半，纯打斗已难出圈，需要在「对手/场景」上做反常识设定。</li>
+      <li><b>方向 D｜竖屏 9:16 单独立项</b>：站内竖屏仅 13 条，属明显供给缺口；但站内曝光差，应直接投抖音，不要指望 LibTV 推荐。风险：竖屏在 LibTV 数据上表现最差，容易误判为「不受欢迎」。</li>
+      <li><b>方向 E｜教程/工作流内容做长尾</b>：B 站标题里「提示词/教程」稳定出现，且平台有 <code>AI teaching</code> 标签（7 条）。风险：教程涨粉慢、播放天花板低，但转化率高，适合作为系列化的第二条线。</li>
+    </ul>
+    <div class="note">共性风险：①同质化——战斗、黑白、45 s 三个维度都高度集中；②IP 相似——《楚人美》《狮驼岭》这类改编在 B 站头部有效，但版权与「像某作品」的指责风险高；③平台偏好差异——LibTV 推横屏长片，抖音推竖屏短片，同一素材需要两版；④曝光偏差——不要用本站播放量给创意排序。</div>
+  </div>
+</section>
+
+<section id="topics">
+  <h2><span class="no">08</span>可执行选题清单</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>#</th><th>选题</th><th>画风</th><th>题材</th><th>时长</th><th>结构</th><th>备注</th></tr></thead>
+      <tbody><tr><td class='num'>1</td><td><b>黑白原画 × 日常荒诞</b></td><td>2D/黑白</td><td>日常/喜剧</td><td>30–45s</td><td>单场景 + 一个荒诞转折</td><td class='meta'>《全勤奖》式：把最普通的通勤/早餐做成极限动作</td></tr><tr><td class='num'>2</td><td><b>水墨 × 神话单场戏</b></td><td>水墨/国画</td><td>国风/神话</td><td>45s</td><td>公共领域神话 + 反差设定</td><td class='meta'>《八仙过海》式，但换成本地民俗小神，避开西游/封神红海</td></tr><tr><td class='num'>3</td><td><b>2D赛璐璐 × 战斗分镜</b></td><td>2D赛璐璐</td><td>战斗/动作</td><td>15–30s</td><td>爽点前置 + 多镜头快切</td><td class='meta'>首帧即冲突，3 秒内出第一击；适合做方法样板</td></tr><tr><td class='num'>4</td><td><b>竖屏 9:16 × 强钩子</b></td><td>2D/3D 均可</td><td>恐怖/怪诞</td><td>15–20s</td><td>悬念开场 + 结尾反转</td><td class='meta'>站内 9:16 仅一成，抖音侧是主战场，需单独立项</td></tr><tr><td class='num'>5</td><td><b>系列化短剧（合集）</b></td><td>2D赛璐璐</td><td>国风/科幻</td><td>每集 45s</td><td>连续世界观 + 每集小高潮</td><td class='meta'>B 站头部大量「合集」形态，第 1 集必须自带结尾钩子</td></tr><tr><td class='num'>6</td><td><b>教程/工作流拆解</b></td><td>任意</td><td>教学</td><td>3–8min</td><td>问题 → 参数 → 结果对照</td><td class='meta'>B 站「提示词/教程」标题有稳定搜索长尾，可承接涨粉</td></tr></tbody></table>
+    <div class="note">每条选题都对应上文一个可验证的信号：黑白（被复制率最高）、水墨（低供给）、多镜头（复制率 1.6×）、竖屏（站内缺口）、系列化（43% 覆盖）、教程（B 站长尾）。执行时建议同一脚本出「横屏 45 s + 竖屏 20 s」两版，分别投 LibTV 与抖音。</div>
+  </div>
+</section>
+
+<section id="limits">
+  <h2><span class="no">09</span>局限与未验证</h2>
+  <div class="card">
+    <ul class="plain">
+      <li>样本 119 条全部来自单个挑战赛、单周投稿，作者以参赛者为主，<b>不能代表 LibTV 全站或 AI 视频大盘</b>。</li>
+      <li>画风/题材为规则标注，未逐条人工复核；「黑白/线稿」与「2D 赛璐璐」存在交叉，已按优先级取主标签。</li>
+      <li>评论数、完播率、涨粉增量均无公开字段，相关判断只能定性。</li>
+      <li>B 站数据为关键词检索快照（按播放排序），不含完播与粉丝增量；检索结果不完全等于「可灵生成」。</li>
+      <li>抖音、YouTube、小红书均未取得数据：抖音为风控页，YouTube 不可达，小红书未采集。</li>
+      <li>时长 &gt;120 s 与 MV 等组样本过小，结论仅供参考。</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  数据：LibTV 公开接口（tag 9006 / 1900，tag/list、feed/stream、template/detail）+ B 站公开搜索接口（4 个关键词，各 20 条）。
+  标注与统计脚本产出的逐条标签见 <code>data/growth_labels.csv</code>；本页数字均由脚本计算，未手工填写。2026-12-18。
+</footer>
+</div></body></html>

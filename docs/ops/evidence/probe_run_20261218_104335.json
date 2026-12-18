@@ -1,0 +1,433 @@
+{
+  "probed_at": "2026-12-18 10:43:36+0800",
+  "proxy": "http://127.0.0.1:18080",
+  "dns": {
+    "api.bilibili.com": {
+      "ok": true,
+      "ms": 19.6,
+      "ips": [
+        "106.118.30.5",
+        "106.118.30.6",
+        "106.118.30.7",
+        "106.118.30.8",
+        "117.23.60.12",
+        "117.23.60.13",
+        "117.23.60.14",
+        "117.23.60.15"
+      ]
+    },
+    "www.bilibili.com": {
+      "ok": true,
+      "ms": 11.2,
+      "ips": [
+        "106.118.30.5",
+        "106.118.30.6",
+        "106.118.30.7",
+        "106.118.30.8",
+        "117.23.60.12",
+        "117.23.60.13",
+        "117.23.60.14",
+        "117.23.60.15"
+      ]
+    },
+    "www.youtube.com": {
+      "ok": true,
+      "ms": 10.5,
+      "ips": [
+        "185.45.5.35",
+        "2001::1"
+      ]
+    },
+    "www.googleapis.com": {
+      "ok": true,
+      "ms": 204.6,
+      "ips": [
+        "172.217.112.4",
+        "172.217.113.4",
+        "172.217.114.4",
+        "172.217.115.4",
+        "172.217.116.4",
+        "172.217.117.4",
+        "172.217.118.4",
+        "172.217.119.4"
+      ]
+    },
+    "www.gstatic.com": {
+      "ok": true,
+      "ms": 212.2,
+      "ips": [
+        "220.181.174.226"
+      ]
+    },
+    "archive.org": {
+      "ok": true,
+      "ms": 12.6,
+      "ips": [
+        "199.16.156.39",
+        "2001::68f4:2ed0"
+      ]
+    },
+    "commons.wikimedia.org": {
+      "ok": true,
+      "ms": 400.3,
+      "ips": [
+        "103.102.166.224",
+        "2001:df2:e500:ed1a::1"
+      ]
+    },
+    "api.wikimedia.org": {
+      "ok": true,
+      "ms": 1077.4,
+      "ips": [
+        "103.102.166.224",
+        "2001:df2:e500:ed1a::1"
+      ]
+    },
+    "www.libtv.com": {
+      "ok": true,
+      "ms": 157.2,
+      "ips": [
+        "2408:400a:819:8a00:92ef:a339:c589:65ee",
+        "2408:400a:819:8a00:92ef:a339:c589:65f1",
+        "2408:400a:819:8a01:c325:26f2:6837:6bbc",
+        "2408:400a:819:8a01:c325:26f2:6837:6bbd",
+        "39.105.106.21",
+        "39.105.16.235",
+        "39.105.79.101",
+        "39.107.251.202"
+      ]
+    },
+    "api.liblib.tv": {
+      "ok": true,
+      "ms": 19.8,
+      "ips": [
+        "8.141.28.73",
+        "8.147.108.102"
+      ]
+    },
+    "api.pexels.com": {
+      "ok": true,
+      "ms": 2085.6,
+      "ips": [
+        "104.18.66.220",
+        "104.18.67.220",
+        "2606:4700::6812:42dc",
+        "2606:4700::6812:43dc"
+      ]
+    },
+    "images.pexels.com": {
+      "ok": true,
+      "ms": 2092.3,
+      "ips": [
+        "104.18.66.220",
+        "104.18.67.220",
+        "2606:4700::6812:42dc",
+        "2606:4700::6812:43dc"
+      ]
+    },
+    "pixabay.com": {
+      "ok": true,
+      "ms": 4091.0,
+      "ips": [
+        "104.18.40.96",
+        "172.64.147.160",
+        "2a06:98c1:3100::6812:2860",
+        "2a06:98c1:3103::ac40:93a0"
+      ]
+    },
+    "cdn.pixabay.com": {
+      "ok": true,
+      "ms": 2094.4,
+      "ips": [
+        "104.18.40.96",
+        "172.64.147.160",
+        "2a06:98c1:3100::6812:2860",
+        "2a06:98c1:3103::ac40:93a0"
+      ]
+    },
+    "www.douyin.com": {
+      "ok": true,
+      "ms": 22.6,
+      "ips": [
+        "106.9.255.164",
+        "106.9.255.165",
+        "240e:940:d00:2214:3::23",
+        "240e:940:d00:2214:3::26"
+      ]
+    }
+  },
+  "results": [
+    {
+      "platform": "bilibili",
+      "label": "B站 匿名设备指纹",
+      "url": "https://api.bilibili.com/x/frontend/finger/spi",
+      "status": 200,
+      "ms": 86.3,
+      "cause": "正常",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "174"
+      },
+      "body_head": "{\"code\":0,\"data\":{\"b_3\":\"37E9A670-E37C-D2F4-E360-07321165CB0B17578infoc\",\"b_4\":\"2342C035-0CEB-4E47-6DBF-8DA2AE576DD617578-026121810-pHpPGjEexRzQf8a6uHsFDA==\"},\"message\":\"ok\"}",
+      "error": null
+    },
+    {
+      "platform": "bilibili",
+      "label": "B站 导航(未登录)",
+      "url": "https://api.bilibili.com/x/web-interface/nav",
+      "status": 200,
+      "ms": 90.8,
+      "cause": "正常",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "259",
+        "X-Bili-Metadata-Ip-Region": "CN"
+      },
+      "body_head": "{\"code\":-101,\"message\":\"账号未登录\",\"ttl\":1,\"data\":{\"isLogin\":false,\"wbi_img\":{\"img_url\":\"https://i0.hdslb.com/bfs/wbi/7cd084941338484aae1ad9425b84077c.png\",\"sub_url\":\"https://i0.hdslb.com/bfs/wbi/4932caff0ff746eab6f01bf08b70ac45.png\"},\"ip_region\":\"CN\"}}",
+      "error": null
+    },
+    {
+      "platform": "bilibili",
+      "label": "B站 热门列表",
+      "url": "https://api.bilibili.com/x/web-interface/popular?ps=1&pn=1",
+      "status": 200,
+      "ms": 133.8,
+      "cause": "正常",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-Bili-Metadata-Ip-Region": "CN"
+      },
+      "body_head": "{\"code\":0,\"message\":\"OK\",\"ttl\":1,\"data\":{\"list\":[{\"aid\":117766375872673,\"videos\":1,\"tid\":21,\"tname\":\"日常\",\"copyright\":1,\"pic\":\"http://i2.hdslb.com/bfs/archive/5a6fa3c899581a6c5c52c99069f8035125f930a1.jpg\",\"title\":\"《大通透时代》《看完视频整个人都通透了》\",\"pubdate\":1796981700,\"ctime\":1796973051,\"desc\":\"关注UP主，观看更多沙雕脑洞纪录片",
+      "error": null
+    },
+    {
+      "platform": "bilibili",
+      "label": "B站 稿件详情",
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GJ411x7h7",
+      "status": 200,
+      "ms": 111.4,
+      "cause": "正常",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "body_head": "{\"code\":0,\"message\":\"OK\",\"ttl\":1,\"data\":{\"bvid\":\"BV1GJ411x7h7\",\"aid\":80433022,\"videos\":1,\"tid\":193,\"tid_v2\":2017,\"tname\":\"\",\"tname_v2\":\"\",\"copyright\":1,\"pic\":\"http://i1.hdslb.com/bfs/archive/5242750857121e05146d5d5b13a47a2a6dd36e98.jpg\",\"title\":\"【官方 MV】Never Gonna Give You Up - Rick Astley\",\"pubdate",
+      "error": null
+    },
+    {
+      "platform": "bilibili",
+      "label": "B站 视频页(HTML)",
+      "url": "https://www.bilibili.com/video/BV1GJ411x7h7/",
+      "status": 412,
+      "ms": 65.5,
+      "cause": "平台策略限制(412)",
+      "headers": {
+        "Content-Type": "text/html",
+        "Server": "openresty",
+        "x-sec-request-id": "0f6ceae7-20c2-5eae-0000-000088807f35"
+      },
+      "body_head": "<!DOCTYPE html>\n<html lang=\"zh-cn\">\n\n<head>\n    <meta http-equiv=\"Access-Control-Allow-Origin\" content=\"*\" />\n    <meta http-equiv=\"Page-Enter\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Page-Exit\" content=\"blendTrans(Duration=0.5)\">\n    <meta http-equiv=\"Content-Type\" content=\"text/h",
+      "error": null
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube 首页",
+      "url": "https://www.youtube.com/",
+      "status": null,
+      "ms": 17.5,
+      "cause": "网络不可达(TLS/SNI 阻断)",
+      "headers": null,
+      "body_head": null,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+    },
+    {
+      "platform": "youtube",
+      "label": "YouTube 数据 API 域",
+      "url": "https://www.googleapis.com/discovery/v1/apis",
+      "status": null,
+      "ms": 5004.1,
+      "cause": "网络不可达(TLS/SNI 阻断)",
+      "headers": null,
+      "body_head": null,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+    },
+    {
+      "platform": "youtube",
+      "label": "gstatic 对照",
+      "url": "https://www.gstatic.com/generate_204",
+      "status": 204,
+      "ms": 216.4,
+      "cause": "正常",
+      "headers": {
+        "Content-Length": "0"
+      },
+      "body_head": "",
+      "error": null
+    },
+    {
+      "platform": "archive",
+      "label": "IA 检索",
+      "url": "https://archive.org/advancedsearch.php?q=collection%3Aopensource_movies&fl%5B%5D=identifier&rows=1&output=json",
+      "status": null,
+      "ms": 1113.6,
+      "cause": "网络不可达(TLS/SNI 阻断)",
+      "headers": null,
+      "body_head": null,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+    },
+    {
+      "platform": "archive",
+      "label": "IA 元数据",
+      "url": "https://archive.org/metadata/nasa",
+      "status": null,
+      "ms": 5003.3,
+      "cause": "网络不可达(TLS/SNI 阻断)",
+      "headers": null,
+      "body_head": null,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+    },
+    {
+      "platform": "wikimedia",
+      "label": "Commons API",
+      "url": "https://commons.wikimedia.org/w/api.php?action=query&meta=siteinfo&format=json",
+      "status": null,
+      "ms": 20023.2,
+      "cause": "网络不可达(超时)",
+      "headers": null,
+      "body_head": null,
+      "error": "URLError: <urlopen error _ssl.c:1012: The handshake operation timed out>"
+    },
+    {
+      "platform": "wikimedia",
+      "label": "api.wikimedia.org",
+      "url": "https://api.wikimedia.org/core/v1/commons/search/page?q=cat&limit=1",
+      "status": null,
+      "ms": 20022.6,
+      "cause": "网络不可达(超时)",
+      "headers": null,
+      "body_head": null,
+      "error": "URLError: <urlopen error _ssl.c:1012: The handshake operation timed out>"
+    },
+    {
+      "platform": "libtv",
+      "label": "LibTV robots",
+      "url": "https://www.libtv.com/robots.txt",
+      "status": 200,
+      "ms": 43.3,
+      "cause": "正常",
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "server": "istio-envoy"
+      },
+      "body_head": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\nDisallow: /login\nDisallow: /register\n\nSitemap: https://www.libtv.com/sitemap.xml\n",
+      "error": null
+    },
+    {
+      "platform": "libtv",
+      "label": "LibTV api 根",
+      "url": "https://api.liblib.tv/",
+      "status": 404,
+      "ms": 30.7,
+      "cause": "待核实(HTTP 404)",
+      "headers": {
+        "server": "istio-envoy",
+        "content-length": "0"
+      },
+      "body_head": "",
+      "error": null
+    },
+    {
+      "platform": "pexels",
+      "label": "Pexels API 无 key",
+      "url": "https://api.pexels.com/v1/search?query=cat&per_page=1",
+      "status": 401,
+      "ms": 565.2,
+      "cause": "凭据缺失",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Length": "64",
+        "Server": "cloudflare",
+        "CF-RAY": "a6bad5108b4767a2-SJC"
+      },
+      "body_head": "{\"status\":401,\"code\":\"Unauthorized\",\"message\":\"Missing API key\"}",
+      "error": null
+    },
+    {
+      "platform": "pexels",
+      "label": "Pexels 图片 CDN",
+      "url": "https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg?auto=compress&w=200",
+      "status": 200,
+      "ms": 626.2,
+      "cause": "正常",
+      "headers": {
+        "Content-Type": "image/jpeg",
+        "Content-Length": "7505",
+        "CF-Ray": "a6bad521bd581172-LAX",
+        "Server": "cloudflare"
+      },
+      "body_head": "����\u0000�Exif\u0000\u0000II*\u0000\b\u0000\u0000\u0000\u0005\u0000\u0012\u0001\u0003\u0000\u0001\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u001a\u0001\u0005\u0000\u0001\u0000\u0000\u0000J\u0000\u0000\u0000\u001b\u0001\u0005\u0000\u0001\u0000\u0000\u0000R\u0000\u0000\u0000(\u0001\u0003\u0000\u0001\u0000\u0000\u0000\u0002\u0000\u0000\u0000i�\u0004\u0000\u0001\u0000\u0000\u0000Z\u0000\u0000\u0000\u0000\u0000\u0000\u0000H\u0000\u0000\u0000\u0001\u0000\u0000\u0000H\u0000\u0000\u0000\u0001\u0000\u0000\u0000\u0002\u0000\u0002�\u0004\u0000\u0001\u0000\u0000\u0000�\u0000\u0000\u0000\u0003�\u0004\u0000\u0001\u0000\u0000\u0000�\u0000\u0000\u0000\u0000\u0000\u0000\u0000��\u0000C\u0000\u0006\u0004\u0005\u0006\u0005\u0004\u0006\u0006\u0005\u0006\u0007\u0007\u0006\b\n\u0010\n\n\t\t\n\u0014\u000e\u000f\f\u0010\u0017\u0014\u0018\u0018\u0017\u0014\u0016\u0016\u001a\u001d%\u001f\u001a\u001b#\u001c\u0016\u0016 , #&')*)\u0019\u001f-0-(0%()(��\u0000C\u0001\u0007\u0007\u0007\n\b\n\u0013\n\n\u0013(\u001a\u0016\u001a((((((((((((((((((((((((((((((((((((((((((((((((((��\u0000\u0011\b\u0000�\u0000�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001c\u0000\u0000\u0000\u0007\u0001\u0001\u0000",
+      "error": null
+    },
+    {
+      "platform": "pixabay",
+      "label": "Pixabay API 无 key",
+      "url": "https://pixabay.com/api/?q=cat&image_type=photo&per_page=3",
+      "status": 400,
+      "ms": 302.5,
+      "cause": "凭据缺失",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Content-Length": "71",
+        "Server": "cloudflare",
+        "CF-RAY": "a6bad53d8b035199-SIN"
+      },
+      "body_head": "[ERROR 400] Invalid or missing API key (https://pixabay.com/api/docs/).",
+      "error": null
+    },
+    {
+      "platform": "pixabay",
+      "label": "Pixabay 图片 CDN",
+      "url": "https://cdn.pixabay.com/photo/",
+      "status": 403,
+      "ms": 254.7,
+      "cause": "平台策略限制(HTTP 403)",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "5176",
+        "Server": "cloudflare",
+        "CF-RAY": "a6bad54c6c98370d-SIN"
+      },
+      "body_head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
+      "error": null
+    },
+    {
+      "platform": "douyin",
+      "label": "抖音 首页",
+      "url": "https://www.douyin.com/",
+      "status": 200,
+      "ms": 118.6,
+      "cause": "正常",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "72914",
+        "Server": "TLB"
+      },
+      "body_head": "<html><head><meta charset=\"UTF-8\" /></head><body></body> <script> var glb;(glb=\"undefined\"==typeof window?global:window)._$jsvmprt=function(b,e,f){function a(){if(\"undefined\"==typeof Reflect||!Reflect.construct)return!1;if(Reflect.construct.sham)return!1;if(\"function\"==typeof Proxy)return!0;try{retu",
+      "error": null
+    },
+    {
+      "platform": "douyin",
+      "label": "抖音 详情接口(未签名)",
+      "url": "https://www.douyin.com/aweme/v1/web/aweme/detail/?aweme_id=7000000000000000000",
+      "status": 403,
+      "ms": 54.7,
+      "cause": "平台策略限制(风控)",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Content-Length": "46",
+        "Server": "TLB"
+      },
+      "body_head": "Blocked by ArgusSecurityPlugin Uifid Not Found",
+      "error": null
+    }
+  ]
+}

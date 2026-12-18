@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "identifier": "night-city-footage",
+    "title": "Night City Stock Footage",
+    "creator": ["Archive Contributor", "Second Creator"],
+    "date": "2020-06-01",
+    "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+    "subject": ["city", "night", "aerial"],
+    "length": "00:02:30"
+  },
+  "files": [
+    {
+      "name": "night-city.mp4",
+      "format": "h.264",
+      "size": "5242880",
+      "width": "1920",
+      "height": "1080"
+    },
+    {
+      "name": "night-city.ogv",
+      "format": "Ogg Video",
+      "size": "8388608"
+    },
+    {
+      "name": "night-city.jpg",
+      "format": "JPEG",
+      "size": "204800"
+    },
+    {
+      "name": "night-city_meta.xml",
+      "format": "Metadata",
+      "size": "1024"
+    }
+  ]
+}

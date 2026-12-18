@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "materialhub"
+version = "0.1.0"
+description = "素材中控：跨平台素材自动获取系统，用于 AI 视频生产"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+youtube = ["yt-dlp>=2024.8.6"]
+dev = [
+    "pytest>=8.0",
+    "yt-dlp>=2024.8.6",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+]
+
+[project.scripts]
+materialhub = "materialhub.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["materialhub*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

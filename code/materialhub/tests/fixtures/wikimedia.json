@@ -1,0 +1,58 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 1001,
+        "ns": 6,
+        "title": "File:Shanghai skyline at night.webm",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Shanghai_night.webm",
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shanghai_night.webm/1600px--Shanghai_night.webm.jpg",
+            "thumbwidth": 1600,
+            "thumbheight": 900,
+            "width": 1920,
+            "height": 1080,
+            "size": 12345678,
+            "mime": "video/webm",
+            "mediatype": "VIDEO",
+            "duration": 12.5,
+            "extmetadata": {
+              "LicenseShortName": {"value": "CC BY-SA 4.0"},
+              "LicenseUrl": {"value": "https://creativecommons.org/licenses/by-sa/4.0/"},
+              "Artist": {"value": "<a href=\"//commons.wikimedia.org/wiki/User:Foo\">Foo Bar</a>"},
+              "DateTimeOriginal": {"value": "2023-05-01 20:30:00"},
+              "ImageDescription": {"value": "Night skyline of Shanghai"},
+              "ObjectName": {"value": "Shanghai skyline at night"}
+            }
+          }
+        ]
+      },
+      {
+        "pageid": 1002,
+        "ns": 6,
+        "title": "File:City lights photo.jpg",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/City_lights.jpg",
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/City_lights.jpg/1600px-City_lights.jpg",
+            "thumbwidth": 1600,
+            "thumbheight": 1067,
+            "width": 4000,
+            "height": 2667,
+            "size": 3456789,
+            "mime": "image/jpeg",
+            "mediatype": "BITMAP",
+            "extmetadata": {
+              "LicenseShortName": {"value": "CC0"},
+              "LicenseUrl": {"value": "https://creativecommons.org/publicdomain/zero/1.0/"},
+              "Artist": {"value": "Jane Doe"},
+              "DateTimeOriginal": {"value": "2021-01-02"}
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

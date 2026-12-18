@@ -1,0 +1,79 @@
+# 采集工具配置示例：复制为 config.toml 后按需修改。
+# 所有敏感信息（Cookie）只通过环境变量或受限权限文件提供，不要写进本文件。
+
+[upstream]
+# DouK-Downloader（JoeanAmier/TikTokDownloader）检出目录。
+# 留空时可用 DOUYIN_UPSTREAM_HOME 环境变量指定。
+home = ""
+
+# 运行上游的 Python 解释器；留空自动使用 <home>/.venv/bin/python，其次当前解释器。
+python = ""
+
+# 上游 Web API 监听地址（本工具自动拉起时使用）
+host = "127.0.0.1"
+port = 5555
+
+# 若上游服务已由用户自行启动，可填写其地址（外部模式），例如 http://127.0.0.1:5555
+# 配置后本工具不会自行拉起上游；Cookie 需在上游 settings.json 中配置。
+server_url = ""
+
+# 拉起上游后的就绪等待时间（秒）
+startup_timeout = 40.0
+
+[request]
+# 两次上游 API 调用之间的随机延时区间（秒）
+min_interval = 4.0
+max_interval = 8.0
+
+# 同时进行的上游 API 调用上限（小规模采集建议 1）
+concurrency = 1
+
+# 失败重试上限（含首次请求）；仅对网络错误、429、5xx 生效
+max_retries = 3
+
+# 单次 HTTP 请求超时（秒）
+timeout = 30.0
+
+# 重试退避基数（秒），实际等待为 base * 2^(n-1) + 随机抖动
+backoff_base = 2.0
+
+[collect]
+# 单次运行最多抓取的页数（上游 search/account/comment 接口的 pages 参数）
+max_pages = 1
+
+# 每页数量（上游要求 >= 5）
+page_size = 10
+
+# 单次运行最多写入的作品数，硬性上限
+max_items = 20
+
+# 是否默认抓取评论（也可以在命令里加 --with-comments）
+with_comments = false
+
+# 评论抓取页数/每页数量
+comment_pages = 1
+comment_count = 20
+
+# 是否下载视频文件（默认关闭，仅采集元数据）
+download_media = false
+
+# 单个视频文件大小上限（MB），超过则跳过下载
+max_media_mb = 200
+
+[output]
+# 输出目录；JSONL、CSV、media、logs 都会写在这里
+dir = "data"
+
+# 断点续采：跳过已存在于 works.jsonl 的作品，并追加写入
+resume = true
+
+[security]
+# Cookie 所在环境变量名
+cookie_env = "DOUYIN_COOKIE"
+
+# 可选：Cookie 文件路径（权限建议 600）；设置后优先于环境变量
+cookie_file = ""
+
+[logging]
+# DEBUG / INFO / WARNING / ERROR
+level = "INFO"

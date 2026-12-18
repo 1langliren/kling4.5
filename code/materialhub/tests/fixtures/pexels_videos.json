@@ -1,0 +1,52 @@
+{
+  "page": 1,
+  "per_page": 2,
+  "videos": [
+    {
+      "id": 857251,
+      "width": 1920,
+      "height": 1080,
+      "duration": 14,
+      "url": "https://www.pexels.com/video/city-night-857251/",
+      "image": "https://images.pexels.com/videos/857251/cover.jpg",
+      "user": {"id": 42, "name": "Alice Chen", "url": "https://www.pexels.com/@alice"},
+      "video_files": [
+        {
+          "id": 1,
+          "quality": "hd",
+          "file_type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "link": "https://videos.pexels.com/video-files/857251/857251-hd_1280_720.mp4"
+        },
+        {
+          "id": 2,
+          "quality": "uhd",
+          "file_type": "video/mp4",
+          "width": 3840,
+          "height": 2160,
+          "link": "https://videos.pexels.com/video-files/857251/857251-uhd_3840_2160.mp4"
+        }
+      ]
+    },
+    {
+      "id": 857252,
+      "width": 1920,
+      "height": 1080,
+      "duration": 8,
+      "url": "https://www.pexels.com/video/skyline-857252/",
+      "image": "https://images.pexels.com/videos/857252/cover.jpg",
+      "user": {"id": 43, "name": "Bob Li", "url": "https://www.pexels.com/@bob"},
+      "video_files": [
+        {
+          "id": 3,
+          "quality": "hd",
+          "file_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "link": "https://videos.pexels.com/video-files/857252/857252-hd_1920_1080.mp4"
+        }
+      ]
+    }
+  ]
+}

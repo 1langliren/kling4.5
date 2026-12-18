@@ -1,0 +1,244 @@
+{
+  "schema": "ai-video-style-baseline/v1",
+  "generated_at": "2026-12-17T18:40:00+08:00",
+  "source": {
+    "platform": "抖音",
+    "short_url": "https://v.douyin.com/JqY_NZeRgag/",
+    "resolved_url": "https://www.iesdouyin.com/share/video/7719582882943028520/",
+    "aweme_id": "7719582882943028520",
+    "author_nickname": "AIGC圈圈",
+    "author_douyin_id": "chibaa_datre",
+    "author_short_id": "22289137821",
+    "author_stats": "粉丝1.2万 / 获赞6.3万",
+    "title": "第1集 | Kling4.5 Preview松弛感一拳秒｜我还没系好腰带",
+    "caption_raw": "Kling4.5 Preview松弛感一拳秒｜我还没系好腰带",
+    "hashtags": ["动漫打斗", "一招秒", "Ai创作浪潮计划", "日漫打斗", "ai打斗"],
+    "published_at": "2026-12-16T01:24:19+08:00",
+    "duration_s": 28.834,
+    "resolution": "1934x1080",
+    "fps": 24,
+    "video_codec": "h264",
+    "audio": "aac 44100Hz stereo",
+    "music": "@AIGC圈圈创作的原声（28s）",
+    "stats_snapshot_at": "2026-12-17T18:32:00+08:00",
+    "stats": {
+      "digg_count": 18972,
+      "comment_count": 452,
+      "collect_count": 3316,
+      "share_count": 4281,
+      "play_count": null
+    },
+    "series": {
+      "episode": 1,
+      "next_episode": "第2集 | Kling4.5 Preview蓄力一刀斩｜一刀两段",
+      "next_episode_duration_s": 41
+    },
+    "access": {
+      "page_opened": true,
+      "login_required": false,
+      "video_file_obtained": true,
+      "downloaded_file": "assets/reference_kling45_yiquanmiao_watermarked.mp4",
+      "downloaded_spec": "1290x720, 31.83s, 带抖音水印与3s片尾推荐卡",
+      "clean_master_obtained": false,
+      "paid_api_used": false
+    },
+    "comments_sampled": [
+      {"user": "全览万里秋", "text": "这一拳居然没爆血雾", "likes": 1, "time": "22小时前·广东"},
+      {"user": "（未显示昵称）", "text": "您好，是近海之王吗", "likes": 29, "time": "1天前·广东"},
+      {"user": "落花有意", "text": "做个动画老是经费爆炸，用ai 应该不用钱吧？", "likes": 404, "time": "1天前·广东"},
+      {"user": "火奉云", "text": "ai之后可以完全取代现在的动漫制作", "likes": 2, "time": "1天前·吉林"},
+      {"user": "Reddddd", "text": "两年前这样做下来得多少钱", "likes": 0, "time": "5分钟前·福建"}
+    ]
+  },
+  "evidence_levels": {
+    "A": "平台元数据或文件实测（ffprobe / 页面 SSR 数据）",
+    "B": "全片4fps抽帧目视判断（主观，时间码±0.2s）",
+    "C": "推断或联想，未经证实"
+  },
+  "style_baseline": {
+    "genre": "日式2D动画风 / 巨物战斗 / 一招秒爽点 / AIGC短片",
+    "logline": "少年在海边礁石上整理腰带，随手一拳把巨型海龙打上天，随后海面只剩涟漪与云柱。",
+    "narrative_formula": [
+      "巨物压场：0–6s，海龙与少年同框，建立体型差",
+      "威胁升级 + 主角静止：6–11.7s，龙逼近，少年只做观察与呼吸",
+      "松弛小动作：11.7–12.15s，系腰带（无蓄力、无表情）",
+      "省略式一击：12.15–12.4s，黑白冲击帧 + 单帧直拳，不画接触点",
+      "余波与留白：12.4–23.45s，水墙、浪、天空、坠落、涟漪",
+      "日常收尾：23.45–28.5s，系好腰带，背对镜头看云柱"
+    ],
+    "relaxed_feeling_recipe": [
+      "打击前做一件与战斗无关的小事（系腰带/整理袖口）",
+      "不吼、不蓄力、不解释招式，表情接近面无表情",
+      "不展示命中瞬间：用单帧黑白冲击帧替代接触点",
+      "打击后先给环境反应，再给人反应",
+      "爆炸时反而抽掉声音，制造'反高潮'"
+    ],
+    "visual_style": {
+      "rendering": "手绘赛璐璐线稿 + 厚涂背景；平面色块与手绘高光并存；轻胶片颗粒",
+      "reference_feel": "吉卜力式海与积云 + 少年漫人设 + 90s/00s日式剧场版质感（观感描述，非作者声明）",
+      "lighting": "正午顶光/侧逆光；硬阴影；皮肤与水面高光；水下光柱与焦散",
+      "composition": "低机位仰拍巨物；主角居中背影；主体常压在画面下1/3；极端特写与大远景交替",
+      "motion": "整体慢（缓推/微漂移）；爆点用径向模糊、速度线、单帧黑白冲击；全程24fps电影感",
+      "texture": "龙鳞湿亮、水珠、盐雾、布料褶皱；海水为厚涂白色浪花"
+    },
+    "palette_approx": [
+      {"name": "天空蓝", "hex": "#4A9BD1", "role": "背景大面积"},
+      {"name": "积云白", "hex": "#F2F4EF", "role": "高光/留白"},
+      {"name": "海面青绿", "hex": "#45B3B8", "role": "主色/环境"},
+      {"name": "深水阴影", "hex": "#1C4A5E", "role": "暗部"},
+      {"name": "浪花白", "hex": "#E9F3F2", "role": "力量可视化"},
+      {"name": "龙鳞蓝灰", "hex": "#33414F", "role": "巨物主体"},
+      {"name": "龙眼金", "hex": "#F2A81C", "role": "威胁焦点"},
+      {"name": "虹膜红", "hex": "#C0392B", "role": "细节强调"},
+      {"name": "腰带橙红", "hex": "#E4592A", "role": "唯一高饱和暖色锚点"},
+      {"name": "肤色", "hex": "#C98C5F", "role": "人物"},
+      {"name": "米白裤", "hex": "#E4DCC4", "role": "人物"},
+      {"name": "藏青上衣", "hex": "#26313D", "role": "人物压暗"}
+    ],
+    "palette_note": "色值为抽帧目测近似（视频压缩与色彩范围会影响取样），仅作方向，不作色彩管理基准。",
+    "camera_language": [
+      "低机位仰拍：让巨物占满画幅、天空留白",
+      "背影中心构图：观众与主角同视点，隐藏表情",
+      "极端特写：眼、赤脚、缠绷带的手、腰带结",
+      "大远景留白：海天一线、俯拍涟漪、云柱",
+      "缓慢推近为主，避免手持与快速摇镜"
+    ],
+    "editing": {
+      "content_duration_s": 28.5,
+      "shot_units": 29,
+      "average_shot_s": 0.98,
+      "rhythm": "长—短—长：铺垫1–2s/镜；爆点0.05–0.15s；余波1.5–2.2s/镜",
+      "transitions": "硬切为主；爆点用单帧黑白冲击帧；无叠化、无花哨转场"
+    },
+    "sound": {
+      "measured": {
+        "integrated_lufs": -19.4,
+        "lra_lu": 8.0,
+        "true_peak_dbfs": -2.6,
+        "silence_windows_s": [[13.04, 13.81], [21.76, 22.22], [28.76, 29.87]],
+        "energy_peak_at_s": 14.25
+      },
+      "design_read": "原声28s；拳后约1.2s近静音→14.25s重击；坠落段与涟漪段各有静音留白；26.25s抬升收尾。",
+      "unverified": "未做听辨/ASR，无法确认是否含人声、旁白或具体音效层次；仅确认响度结构与静音位置。"
+    },
+    "text_layer": {
+      "in_video_subtitles": false,
+      "stickers": false,
+      "watermark": "抖音下载水印（抖音号 chibaa_datre + AIGC圈圈）+ 28.7s后抖音片尾推荐卡",
+      "ai_label": "片尾卡含平台'内容由AI生成'相关标识（平台自动添加）",
+      "note": "标题与话题只存在于文案层，画面内无标题字；若我们复用该风格，需自行设计封面字/片头。"
+    },
+    "aspect_ratio": {
+      "source": "16:9 横屏（1934x1080）",
+      "vertical_note": "若改9:16竖屏，不能直接裁切：主角位于画面下1/3、巨物占上半，需重新构图。"
+    },
+    "do": [
+      "巨物占画幅2/3以上，主角小且居中背影",
+      "用海、浪、云、涟漪做'力量显示器'",
+      "打前安排一个日常小动作",
+      "打后先拍环境，再拍人",
+      "保留一次'静音'作为反高潮",
+      "橙红腰带作为唯一高饱和暖色"
+    ],
+    "dont": [
+      "不做多回合对打",
+      "不画血、断肢、伤口",
+      "不让主角喊招式名",
+      "不用快速摇镜/手持",
+      "不加字幕、贴纸、花字",
+      "不用3D写实/塑料皮肤渲染"
+    ],
+    "style_tokens_en": [
+      "2D hand-drawn anime film still",
+      "cel shading with painted highlights",
+      "Studio Ghibli-quality ocean and cumulus clouds",
+      "high saturation teal and orange complementary palette",
+      "strong midday sunlight, rim light, hard shadows",
+      "subtle film grain, 24fps cinematic",
+      "low-angle wide shot, tiny silhouette against colossal creature",
+      "extreme close-up, shallow depth of field",
+      "radial speed lines, monochrome impact frame",
+      "no text, no watermark, no logo"
+    ]
+  },
+  "shots": [
+    {"id": "S01", "start": 0.0, "end": 0.7, "scale": "大远景", "camera": "低机位仰拍 / 极缓推", "content": "少年背对镜头立于礁石，海龙巨首从海面探出，海水从鳞甲倾泻；正午逆光、积云", "function": "冷开场：人vs巨物体型差", "confidence": "B"},
+    {"id": "S02", "start": 0.7, "end": 1.15, "scale": "大特写", "camera": "固定微推", "content": "龙眼：金色虹膜、红色放射纹、竖瞳，周围湿亮蓝灰鳞片", "function": "威胁与材质锚点", "confidence": "B"},
+    {"id": "S03", "start": 1.15, "end": 1.45, "scale": "近景", "camera": "横移/跟随", "content": "龙首侧转，骨色角与背刺，水面反光", "function": "尺度与立体感", "confidence": "B"},
+    {"id": "S04", "start": 1.45, "end": 2.4, "scale": "俯拍/水下", "camera": "下摇入水", "content": "青绿海水中的漩涡环与暗色躯体", "function": "暗示龙体盘绕、空间纵深", "confidence": "B"},
+    {"id": "S05", "start": 2.4, "end": 3.75, "scale": "水下中景", "camera": "缓慢前推", "content": "光柱、海藻、暗色巨影掠过、气泡", "function": "世界观与不安感", "confidence": "B"},
+    {"id": "S06", "start": 3.75, "end": 4.4, "scale": "仰拍中景", "camera": "上摇", "content": "水下仰拍水面：焦散光纹与白色泡沫流，画面偏抽象", "function": "能量积累", "confidence": "B"},
+    {"id": "S07", "start": 4.4, "end": 5.4, "scale": "特写", "camera": "微推", "content": "湿鳞、水珠、暗部高光；末尾切入口腔内侧", "function": "生物质感", "confidence": "B"},
+    {"id": "S08", "start": 5.4, "end": 5.75, "scale": "中远景", "camera": "固定", "content": "海蛇破水直立、张口，水幕与气泡环，背光剪影", "function": "威胁具象化", "confidence": "B"},
+    {"id": "S09", "start": 5.75, "end": 6.45, "scale": "远景", "camera": "固定", "content": "少年仍立于礁石，白浪拍礁", "function": "回扣开场：主角'不动'", "confidence": "B"},
+    {"id": "S10", "start": 6.45, "end": 6.85, "scale": "特写", "camera": "低机位固定", "content": "赤脚踩湿岩，浪沫掠过脚背", "function": "松弛感细节①；节奏点", "confidence": "B"},
+    {"id": "S11", "start": 6.85, "end": 7.6, "scale": "中远景", "camera": "横移", "content": "龙背/鳍破水，白浪翻涌", "function": "威胁移动", "confidence": "B"},
+    {"id": "S12", "start": 7.6, "end": 9.0, "scale": "近景组接", "camera": "快速切换", "content": "龙首破水、张口嘶吼、鳞片三连", "function": "压迫感升级", "confidence": "B"},
+    {"id": "S13", "start": 9.0, "end": 10.2, "scale": "中景", "camera": "侧向固定", "content": "少年侧身，橙腰带飘动，龙在身后", "function": "对峙关系", "confidence": "B"},
+    {"id": "S14", "start": 10.2, "end": 11.0, "scale": "大特写", "camera": "固定微推", "content": "正脸：白发、窄眼、平静；海水散景", "function": "情绪锚点：不紧张", "confidence": "B"},
+    {"id": "S15", "start": 11.0, "end": 11.7, "scale": "中景", "camera": "固定", "content": "少年与龙同框，体型差最大化", "function": "力量关系确认", "confidence": "B"},
+    {"id": "S16", "start": 11.7, "end": 12.15, "scale": "大特写×3", "camera": "固定", "content": "系橙腰带、缠白绷带的前臂、握拳", "function": "标题动作：我还没系好腰带", "confidence": "B"},
+    {"id": "S17", "start": 12.15, "end": 12.2, "scale": "单帧", "camera": "无", "content": "黑白高反差冲击帧：少年剪影+放射状速度线/飞溅", "function": "抽象化打击，省略接触点", "confidence": "B"},
+    {"id": "S18", "start": 12.2, "end": 12.35, "scale": "中景", "camera": "固定+径向模糊", "content": "右直拳完全伸展，腰带飞起，龙影在右", "function": "全片唯一明确动作帧", "confidence": "B"},
+    {"id": "S19", "start": 12.35, "end": 13.7, "scale": "中远景", "camera": "固定微推", "content": "水墙在少年面前升起成龙形，少年背影不动", "function": "力量可视化", "confidence": "B"},
+    {"id": "S20", "start": 13.7, "end": 15.2, "scale": "大远景", "camera": "低机位/多角度", "content": "巨浪墙与白沫，少年剪影", "function": "尺度升级", "confidence": "B"},
+    {"id": "S21", "start": 15.2, "end": 17.4, "scale": "大远景空镜", "camera": "固定/轻摇", "content": "浪砸礁石、白沫、水汽", "function": "环境余波", "confidence": "B"},
+    {"id": "S22", "start": 17.4, "end": 18.4, "scale": "大远景", "camera": "固定", "content": "海天一线、积云、极简留白", "function": "呼吸/转场", "confidence": "B"},
+    {"id": "S23", "start": 18.4, "end": 20.0, "scale": "大远景/俯拍", "camera": "跟随下坠", "content": "黑点（龙）穿云坠落，逐渐接近海面", "function": "因果补全（省略式）", "confidence": "B"},
+    {"id": "S24", "start": 20.0, "end": 20.25, "scale": "特写", "camera": "快速", "content": "龙首触海，水花与运动模糊", "function": "二次冲击", "confidence": "B"},
+    {"id": "S25", "start": 20.25, "end": 22.4, "scale": "大远景俯拍", "camera": "高空固定", "content": "同心圆涟漪扩散，中央水柱升起", "function": "余波与'轻'", "confidence": "B"},
+    {"id": "S26", "start": 22.4, "end": 23.45, "scale": "俯拍", "camera": "固定", "content": "同一俯拍机位延续：水柱升高、涟漪外扩", "function": "平息", "confidence": "B"},
+    {"id": "S27", "start": 23.45, "end": 25.3, "scale": "中景", "camera": "固定", "content": "少年立于防波堤上系腰带（正面）", "function": "回到日常", "confidence": "B"},
+    {"id": "S28", "start": 25.3, "end": 25.95, "scale": "大特写", "camera": "微推", "content": "橙腰带缠绕、打结与绷带手部", "function": "细节回扣", "confidence": "B"},
+    {"id": "S29", "start": 25.95, "end": 28.5, "scale": "大远景", "camera": "缓推", "content": "少年背对镜头立于延伸入海的礁石上，远处云柱，脚边涟漪扩散", "function": "收尾海报帧", "confidence": "B"}
+  ],
+  "prompts": {
+    "global_style": "2D hand-drawn anime film still, Japanese cel animation, clean bold line art, flat cel shading with painted highlights, Studio Ghibli-quality ocean and towering cumulus clouds, high-saturation teal-and-orange palette, strong midday sunlight, rim light, hard shadows, subtle film grain, cinematic 24fps, 16:9, no text, no watermark, no logo",
+    "character_lock": "a lean teenage boy, tan skin, spiky platinum-white hair, sharp narrow dark eyes, calm expression; navy sleeveless tank top, cream-white cropped hakama pants, barefoot, white bandage wraps on both forearms, vivid orange-red sash tied at the waist",
+    "monster_lock": "a colossal sea serpent dragon, dark slate-blue scales, pale bone-colored horns and dorsal spikes, glowing amber slit-pupil eyes, water streaming off its body, Godzilla-scale mass",
+    "environment_lock": "turquoise ocean, thick white foam, wet dark rocks, bright blue sky with huge white cumulus clouds, distant horizon, sea spray and salt mist",
+    "shots": [
+      {"id": "S01", "prompt": "Wide low-angle shot from behind: a small boy stands on a wet rock at the shoreline facing a colossal sea dragon rising from a turquoise ocean, waterfalls pouring off its scaled body; huge white cumulus clouds, bright noon sun, backlit silhouette; camera slowly pushes in; epic scale contrast, 16:9"},
+      {"id": "S02", "prompt": "Extreme macro close-up of a dragon's amber eye, crimson radial iris fibers, vertical slit pupil, wet slate-blue scales around it, sunlight glinting on the wet surface, shallow depth of field, slow push-in, 16:9"},
+      {"id": "S10", "prompt": "Extreme close-up of bare feet stepping onto wet dark rock, sea foam washing around the toes, low camera angle, water droplets, hard midday sunlight, shallow focus, 16:9"},
+      {"id": "S16", "prompt": "Tight close-up of hands tying a vivid orange-red sash around the waist, white bandage-wrapped forearms, fabric folds, calm deliberate motion, bright sunlight, shallow depth of field, face not visible, 16:9"},
+      {"id": "S18", "prompt": "Medium shot: a boy throws a single straight right punch, arm fully extended, torso twisted, orange sash flying, bare feet planted wide on the rock; the dark mass of a sea dragon on the right; radial speed lines, motion blur, impact distortion, 16:9"},
+      {"id": "S29", "prompt": "Extreme wide shot from behind: the boy stands on a narrow dark stone breakwater stretching into the sea, orange sash drifting in the wind, concentric ripples spreading around the rocks, a towering cumulus column on the horizon, serene mood, slow push-in, 16:9"}
+    ],
+    "negative": "3D render, CGI, photorealistic, plastic skin, extra fingers, deformed hands, text, watermark, subtitles, logo, blood, gore, low resolution, blurry, jitter, character morphing, inconsistent costume",
+    "params_suggestion": {
+      "aspect_ratio": "16:9",
+      "clip_length_s": "5（爆点镜头可3–5）",
+      "fps": 24,
+      "camera": "固定或极缓推；爆点用固定+后期径向模糊",
+      "motion_strength": "松弛镜头低；爆点镜头高",
+      "note": "以上为建议参数，需按 Kling 4.5 实际界面选项实测调整。"
+    },
+    "post_production_notes": [
+      "黑白冲击帧（S17）建议后期单帧插入，不用模型生成",
+      "放射速度线、水花增强、盐雾可用合成叠加",
+      "片头标题/封面字需自行设计，原片画面内无字",
+      "音效需另做：拳后1.2s静音→重击→收尾抬升"
+    ]
+  },
+  "open_questions": [
+    {"priority": "blocking", "q": "目标画幅：沿用16:9横屏，还是改9:16竖屏投放抖音？竖屏需重新构图。"},
+    {"priority": "blocking", "q": "是否沿用'少年vs海龙'母题与角色外观，还是只借风格与节奏？如沿用，需评估与《海贼王》（白发+橙腰带+近海之王）的视觉相似与IP风险。"},
+    {"priority": "blocking", "q": "生产边界：允许后期介入（冲击帧/速度线/合成/字幕），还是必须纯模型直出？"},
+    {"priority": "high", "q": "单条时长目标：15s / 28s / 45s？"},
+    {"priority": "high", "q": "是否需要人声/旁白/音效设计？BGM版权来源？"},
+    {"priority": "high", "q": "角色参考图（三视图/表情/服装细节）是否提供？"},
+    {"priority": "medium", "q": "交付规格：1080p/4K、24fps？"},
+    {"priority": "medium", "q": "单镜头候选条数与总预算上限（成本控制需要）？"},
+    {"priority": "medium", "q": "是否需要系列化（第1/2集）与统一片头片尾？"},
+    {"priority": "medium", "q": "验收标准：动作流畅度、手部、脸部一致性、镜头稳定性的阈值？"}
+  ],
+  "uncertainty": [
+    "未听辨音频内容，无法确认人声/旁白/音效构成，仅确认响度与静音位置。",
+    "未获取无水印原片；色值为目测近似，受压缩与色彩范围影响。",
+    "镜头时间码来自4fps抽帧目视，误差约±0.2s。",
+    "创作者标题声称使用 Kling4.5 Preview，具体工具链（首帧图/后期/剪辑）未验证。",
+    "角色与《海贼王》的关联来自观感与评论区联想，非作者声明。",
+    "播放量未公开（接口返回0）。"
+  ]
+}

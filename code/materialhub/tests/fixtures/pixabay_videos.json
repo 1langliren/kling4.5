@@ -1,0 +1,62 @@
+{
+  "total": 2,
+  "totalHits": 2,
+  "hits": [
+    {
+      "id": 55001,
+      "pageURL": "https://pixabay.com/videos/id-55001/",
+      "type": "film",
+      "tags": "city, night, aerial, skyline",
+      "duration": 21,
+      "views": 1000,
+      "downloads": 320,
+      "likes": 12,
+      "user": "PixaLoop",
+      "videos": {
+        "large": {
+          "url": "https://cdn.pixabay.com/video/2024/55001/large.mp4",
+          "width": 1920,
+          "height": 1080,
+          "size": 5000000
+        },
+        "medium": {
+          "url": "https://cdn.pixabay.com/video/2024/55001/medium.mp4",
+          "width": 1280,
+          "height": 720,
+          "size": 2000000
+        },
+        "small": {
+          "url": "https://cdn.pixabay.com/video/2024/55001/small.mp4",
+          "width": 960,
+          "height": 540,
+          "size": 900000
+        },
+        "tiny": {
+          "url": "https://cdn.pixabay.com/video/2024/55001/tiny.mp4",
+          "width": 640,
+          "height": 360,
+          "size": 300000
+        }
+      }
+    },
+    {
+      "id": 55002,
+      "pageURL": "https://pixabay.com/videos/id-55002/",
+      "type": "film",
+      "tags": "city, traffic",
+      "duration": 9,
+      "views": 200,
+      "downloads": 30,
+      "likes": 1,
+      "user": "PixaLoop",
+      "videos": {
+        "medium": {
+          "url": "https://cdn.pixabay.com/video/2024/55002/medium.mp4",
+          "width": 1280,
+          "height": 720,
+          "size": 1000000
+        }
+      }
+    }
+  ]
+}

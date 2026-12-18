@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风格基准卡 · Kling4.5 Preview「松弛感一拳秒」</title>
+<style>
+  :root{
+    --bg:#0a1117; --panel:#111d26; --panel2:#0e1820; --line:#22323e;
+    --text:#e8f0f5; --muted:#93a7b4; --dim:#6b808d;
+    --accent:#e0a458; --accent2:#5fc2c9; --red:#e05a3a; --green:#6fbf8b;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75; font-size:15px;
+  }
+  a{color:var(--accent2);text-decoration:none;border-bottom:1px dotted rgba(95,194,201,.5)}
+  a:hover{color:#9fe6ea}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  header.hero{padding:64px 0 40px;border-bottom:1px solid var(--line);background:
+    radial-gradient(1200px 420px at 15% -10%, rgba(95,194,201,.16), transparent 60%),
+    radial-gradient(900px 380px at 90% 0%, rgba(224,164,88,.12), transparent 60%);}
+  .eyebrow{font-size:12px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
+  h1{font-size:40px;line-height:1.25;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}
+  h1 small{display:block;font-size:17px;font-weight:400;color:var(--muted);letter-spacing:0;margin-top:10px}
+  .verdict{margin:26px 0 0;padding:18px 22px;border-left:3px solid var(--accent);background:rgba(224,164,88,.06);color:#f2e6d4;font-size:15.5px}
+  .badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .badge{font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--panel)}
+  .badge b{color:var(--text)}
+  .badge.a b{color:var(--green)} .badge.b b{color:var(--accent2)} .badge.c b{color:var(--accent)}
+  nav.toc{position:sticky;top:0;z-index:20;background:rgba(10,17,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav.toc .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:12px;padding-bottom:12px;font-size:13px;white-space:nowrap}
+  nav.toc a{color:var(--muted);border:0}
+  nav.toc a:hover{color:var(--text)}
+  section{padding:52px 0 10px;border-bottom:1px solid var(--line)}
+  h2{font-size:23px;margin:0 0 8px;letter-spacing:-.005em}
+  h2 .no{color:var(--accent);font-size:15px;margin-right:10px;font-family:ui-monospace,Menlo,monospace}
+  .lead{color:var(--muted);margin:0 0 26px;font-size:14.5px}
+  h3{font-size:16.5px;margin:30px 0 12px;color:#f0f6fa}
+  p{margin:0 0 14px}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+  .kpi{padding:16px 18px}
+  .kpi .num{font-size:26px;font-weight:700;color:var(--accent2);line-height:1.2}
+  .kpi .lbl{font-size:12.5px;color:var(--muted);margin-top:4px}
+  table{width:100%;border-collapse:collapse;font-size:13.8px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:500;font-size:12.5px;letter-spacing:.04em;background:var(--panel2)}
+  td b{color:#fff;font-weight:600}
+  .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.6px}
+  .muted{color:var(--muted)} .dim{color:var(--dim)}
+  .tag{display:inline-block;font-size:11px;line-height:1.6;padding:1px 7px;border-radius:4px;vertical-align:1px;margin-left:6px}
+  .tag.a{background:rgba(111,191,139,.14);color:var(--green);border:1px solid rgba(111,191,139,.35)}
+  .tag.b{background:rgba(95,194,201,.14);color:var(--accent2);border:1px solid rgba(95,194,201,.35)}
+  .tag.c{background:rgba(224,164,88,.14);color:var(--accent);border:1px solid rgba(224,164,88,.35)}
+  .imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 6px}
+  .imgs figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .imgs img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+  .imgs figcaption{padding:10px 12px;font-size:12.5px;color:var(--muted)}
+  .swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:16px 0 8px}
+  .sw{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+  .sw .chip{height:58px}
+  .sw .meta{padding:8px 9px;font-size:11.5px;line-height:1.5}
+  .sw .meta b{display:block;font-size:12.5px;color:#fff}
+  .sw .meta span{color:var(--muted);font-family:ui-monospace,Menlo,monospace;font-size:11px}
+  .shots{width:100%;border-collapse:collapse;font-size:13.2px}
+  .shots td{padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .shots tr.phase td{background:#0f2a33;color:#bfe7ec;font-size:12.5px;letter-spacing:.08em;padding:6px 10px;font-weight:600}
+  .shots td.t{width:150px}
+  .shots td.t img{width:150px;display:block;border-radius:5px;border:1px solid #1d2c37;margin-bottom:4px;aspect-ratio:16/9;object-fit:cover}
+  .shots td.t .id{font-family:ui-monospace,Menlo,monospace;color:var(--accent);font-size:12px}
+  .shots td.t .tc{color:var(--dim);font-size:11.5px;margin-left:6px}
+  .shots td.s{width:108px;color:var(--muted)}
+  .shots td.f{width:150px;color:var(--muted);font-size:12.5px}
+  .chart{width:100%;display:block;border:1px solid var(--line);border-radius:8px;margin:8px 0 6px;background:#0f1a21}
+  pre{background:#0b151d;border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:8px;padding:14px 16px;overflow-x:auto;font-size:12.8px;line-height:1.65;white-space:pre-wrap;word-break:break-word;color:#d9e6ee;margin:10px 0 18px}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.8px;color:#bfe7ec;background:rgba(95,194,201,.08);padding:1px 5px;border-radius:4px}
+  ul.clean{list-style:none;padding:0;margin:0}
+  ul.clean li{padding:10px 0 10px 22px;border-bottom:1px dashed var(--line);position:relative}
+  ul.clean li:before{content:"—";position:absolute;left:0;color:var(--accent)}
+  .q{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
+  .q .p{flex:0 0 74px;font-size:11px;text-align:center;border-radius:4px;padding:2px 0;margin-top:3px;letter-spacing:.04em}
+  .q .p.blocking{background:rgba(224,90,58,.16);color:#f0957f;border:1px solid rgba(224,90,58,.4)}
+  .q .p.high{background:rgba(224,164,88,.14);color:var(--accent);border:1px solid rgba(224,164,88,.35)}
+  .q .p.medium{background:rgba(147,167,180,.12);color:var(--muted);border:1px solid var(--line)}
+  .note{font-size:12.8px;color:var(--dim);margin-top:10px}
+  .warn{background:rgba(224,90,58,.07);border:1px solid rgba(224,90,58,.28);border-radius:8px;padding:14px 16px;font-size:13.5px;color:#f0c9bd}
+  footer{padding:40px 0 70px;color:var(--dim);font-size:12.5px}
+  .src{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+  @media (max-width:900px){
+    h1{font-size:30px} .g3,.g4,.g2{grid-template-columns:1fr 1fr}
+    .swatches{grid-template-columns:repeat(3,1fr)} .imgs{grid-template-columns:1fr}
+    .shots td.f,.shots td.s{display:none} .shots td.t{width:120px} .shots td.t img{width:120px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Style Baseline / 参考片拆解</div>
+    <h1>Kling4.5 Preview「松弛感一拳秒」
+      <small>抖音 · AIGC圈圈 · 第1集 · 28.8s · 16:9 · 24fps · 无字幕</small>
+    </h1>
+    <p class="verdict"><b>一句话结论：</b>这是一条可复用的「日式 2D 动画 + 巨物压场 + 省略式一击 + 反高潮静音」爽片模板。真正决定质感的是<b>节奏与留白</b>，不是模型画质；落到我们的生产上，需要先拍板<b>画幅</b>与<b>是否沿用少年/海龙母题</b>。</p>
+    <div class="badges">
+      <span class="badge a"><b>A</b> 平台元数据 / 文件实测</span>
+      <span class="badge b"><b>B</b> 全片 4fps 抽帧目视</span>
+      <span class="badge c"><b>C</b> 推断 / 联想（待核实）</span>
+      <span class="badge">抓取时间 2026-12-17 18:32 CST</span>
+      <span class="badge">未调用任何付费生成接口</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="wrap">
+    <a href="#facts">01 元数据</a>
+    <a href="#access">02 获取与方法</a>
+    <a href="#card">03 风格基准卡</a>
+    <a href="#shots">04 镜头拆解</a>
+    <a href="#rhythm">05 节奏与声音</a>
+    <a href="#prompts">06 提示词草案</a>
+    <a href="#recipe">07 生产建议</a>
+    <a href="#gaps">08 待确认</a>
+    <a href="#evidence">09 证据与来源</a>
+  </div>
+</nav>
+
+<section id="facts">
+  <div class="wrap">
+    <h2><span class="no">01</span>来源与可核实信息</h2>
+    <p class="lead">以下字段来自抖音分享页 SSR 数据与 ffprobe 实测，属 A 级证据。互动数据为 2026-12-17 18:32 快照，会持续变化。</p>
+
+    <div class="grid g4" style="margin-bottom:22px">
+      <div class="card kpi"><div class="num">28.834s</div><div class="lbl">原片时长（下载版 31.83s，含 3s 平台片尾卡）</div></div>
+      <div class="card kpi"><div class="num">29</div><div class="lbl">剪辑单元 / 28.5s 正片，平均 ≈0.98s</div></div>
+      <div class="card kpi"><div class="num">1.90万</div><div class="lbl">点赞（评论 452 / 收藏 3316 / 分享 4281）</div></div>
+      <div class="card kpi"><div class="num">0</div><div class="lbl">画面内字幕与贴纸数量</div></div>
+    </div>
+
+    <table>
+      <tr><th style="width:150px">字段</th><th>内容</th><th style="width:70px">等级</th></tr>
+      <tr><td>平台 / 短链</td><td>抖音 · <a href="https://v.douyin.com/JqY_NZeRgag/" target="_blank" rel="noreferrer">v.douyin.com/JqY_NZeRgag</a><br><span class="mono dim">解析后：iesdouyin.com/share/video/7719582882943028520/</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>作品 ID</td><td class="mono">7719582882943028520</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>作者</td><td><b>AIGC圈圈</b>（抖音号 <span class="mono">chibaa_datre</span>，short_id 22289137821）<br>粉丝 1.2万 / 获赞 6.3万 · 签名「AI游牧人 侵权必究」</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>标题 / 文案</td><td><b>第1集 | Kling4.5 Preview松弛感一拳秒｜我还没系好腰带</b><br><span class="dim">文案原文：Kling4.5 Preview松弛感一拳秒｜我还没系好腰带（"第1集"来自页面/合集标记）</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>话题标签</td><td>#动漫打斗 #一招秒 #Ai创作浪潮计划 #日漫打斗 #ai打斗</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>发布时间</td><td>2026-12-16 01:24:19（UTC+8）</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>规格</td><td>1934×1080（约 16:9）· H.264 · 24fps · AAC 44.1kHz 立体声 · 3.39 Mbps<br><span class="dim">平台提供 720p 下载版：1290×720，带水印</span></td><td><span class="tag a">A</span></td></tr>
+      <tr><td>音乐</td><td>「@AIGC圈圈创作的原声」· 28s（原声轨，非曲库署名音乐）</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>互动数据</td><td>点赞 18,972 · 评论 452 · 收藏 3,316 · 分享 4,281 · 播放量未公开（接口返回 0）</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>系列信息</td><td>标注「第1集」；同页列出第2集《Kling4.5 Preview蓄力一刀斩｜一刀两段》41s，话题一致</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>画面文本</td><td>无字幕、无贴纸、无标题字；仅抖音下载水印（抖音号 chibaa_datre + AIGC圈圈）与 28.7s 后的平台片尾推荐卡（含 AI 生成标识）</td><td><span class="tag b">B</span></td></tr>
+      <tr><td>评论区样本</td><td>
+        「这一拳居然没爆血雾」22小时前·广东（1赞）<br>
+        「您好，是近海之王吗」1天前·广东（29赞）<br>
+        「做个动画老是经费爆炸，用ai 应该不用钱吧？」1天前·广东（404赞）<br>
+        「ai之后可以完全取代现在的动漫制作」1天前·吉林（2赞）<br>
+        「两年前这样做下来得多少钱」5分钟前·福建（0赞）
+      </td><td><span class="tag a">A</span></td></tr>
+    </table>
+
+    <div class="imgs">
+      <figure><img src="assets/hero_open.jpg" alt="开场巨物同框"><figcaption>00:00 冷开场：少年背影 + 海龙巨首，无片头字</figcaption></figure>
+      <figure><img src="assets/hero_punch.jpg" alt="直拳帧"><figcaption>00:12.25 全片唯一明确动作帧：右直拳全伸展</figcaption></figure>
+      <figure><img src="assets/hero_end.jpg" alt="结尾背影"><figcaption>00:27.6 结尾：背影、涟漪、远处云柱</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <h2><span class="no">02</span>获取情况与分析方法</h2>
+    <p class="lead">链接可直接打开，无需登录即可读到公开页数据；720p 带水印文件可获取，无水印原片未获取。</p>
+    <div class="grid g2">
+      <div class="card">
+        <h3 style="margin-top:0">拿到了什么</h3>
+        <ul class="clean">
+          <li>分享页 SSR 数据：标题、作者、话题、发布时间、互动、音乐、系列、播放地址</li>
+          <li>视频文件：720p 带水印版（13.5MB），可用于逐帧分析</li>
+          <li>原片参数：1934×1080 / 24fps / 28.834s / AAC 立体声</li>
+          <li>音频实测：−19.4 LUFS、LRA 8.0 LU、True Peak −2.6 dBFS、3 处近静音</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">没拿到 / 不能确认</h3>
+        <ul class="clean">
+          <li>无水印母版、原始生成工程、提示词、模型版本与参数（标题自称 Kling4.5 Preview，未验证）</li>
+          <li>音频内容未做听辨/转写：无法确认是否有人声、旁白、具体音效层次</li>
+          <li>播放量、完播率、涨粉数据不公开</li>
+          <li>画面内没有任何作者手写字，无法从画面反推文案意图</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">方法：ffprobe 实测 → 全片 4fps 抽帧（128 帧）逐格目视 → 关键帧全分辨率核对 → 场景检测（阈值 0.1/0.2，AI 画面噪声大，仅作辅助）→ 音频 RMS 0.25s 窗 + EBU R128 + silencedetect。镜头时间码为目视估读，误差约 ±0.2s。参考片文件：<a href="assets/reference_kling45_yiquanmiao_watermarked.mp4">reference_kling45_yiquanmiao_watermarked.mp4</a>（带平台水印，仅内部比对用）。</p>
+  </div>
+</section>
+
+<section id="card">
+  <div class="wrap">
+    <h2><span class="no">03</span>风格基准卡</h2>
+    <p class="lead">这一节可直接作为分镜与提示词的输入约束；每条都能在片中对应到具体镜头。</p>
+
+    <h3>3.1 叙事公式（六拍）</h3>
+    <table>
+      <tr><th style="width:120px">节拍</th><th style="width:110px">时间</th><th>做法</th><th style="width:180px">对应镜头</th></tr>
+      <tr><td><b>巨物压场</b></td><td>0–6s</td><td>开场即人 vs 巨物同框，不解释世界观；用眼、鳞、口、水下等特写堆质感</td><td>S01–S09</td></tr>
+      <tr><td><b>威胁升级</b></td><td>6–11.7s</td><td>巨物移动、破水、逼近；主角只站着看，制造"不动"的反差</td><td>S10–S15</td></tr>
+      <tr><td><b>松弛小动作</b></td><td>11.7–12.15s</td><td>系腰带、缠绷带的手、握拳——三连大特写，不吼不蓄力</td><td>S16</td></tr>
+      <tr><td><b>省略式一击</b></td><td>12.15–12.4s</td><td>单帧黑白冲击帧 + 0.15s 直拳，不画接触点、不画血</td><td>S17–S18</td></tr>
+      <tr><td><b>余波与留白</b></td><td>12.4–23.45s</td><td>水墙→浪→天空→龙坠落→海面涟漪；声音在爆点后反而抽空</td><td>S19–S26</td></tr>
+      <tr><td><b>日常收尾</b></td><td>23.45–28.5s</td><td>系好腰带，背对镜头看云柱；把"战斗"降回"日常"</td><td>S27–S29</td></tr>
+    </table>
+    <p class="note"><b>结构代价：</b>全片到 12.15s 才出拳，前 43% 都在铺垫巨物与主角的"不动"。如果压到 15s，可以砍 S03–S08 的部分特写，但 S01、S10、S16、S18、S29 五个锚点不能删。</p>
+
+    <h3>3.2 「松弛感」的可执行配方</h3>
+    <div class="grid g3">
+      <div class="card"><b>① 打前做小事</b><p class="muted" style="margin:6px 0 0">系腰带 / 整理袖口 / 掸灰。动作要慢、要完整，占 0.4–0.6s，给观众"他不着急"的信号。</p></div>
+      <div class="card"><b>② 表情与声音都收</b><p class="muted" style="margin:6px 0 0">不吼、不喊招式、不解释；正脸大特写给平静，BGM 不升反降。</p></div>
+      <div class="card"><b>③ 不展示命中</b><p class="muted" style="margin:6px 0 0">接触点用单帧黑白冲击帧/速度线替代，结果用水墙、云、涟漪间接表达。</p></div>
+    </div>
+    <p class="note"><b>动作极简：</b>主角全片只有三个动作——站立、系腰带、右直拳。动作越少，"松弛"越成立；生成难度也因此主要落在环境（水、云、鳞）而不是人物表演。</p>
+
+    <h3>3.3 视觉维度</h3>
+    <table>
+      <tr><th style="width:120px">维度</th><th>基准（可写进提示词）</th></tr>
+      <tr><td>画风</td><td>日式 2D 手绘赛璐璐 + 厚涂背景；平面色块 + 手绘高光；轻胶片颗粒；90s/00s 剧场版质感（观感，非作者声明）</td></tr>
+      <tr><td>光线</td><td>正午顶光/侧逆光；硬阴影；皮肤与鳞片湿亮高光；水下光柱与焦散；天空大面积过曝留白</td></tr>
+      <tr><td>色彩</td><td>青蓝（海/天）主导 + 橙红（腰带）唯一高饱和互补；暗部压蓝灰；白浪作为最高亮</td></tr>
+      <tr><td>构图</td><td>低机位仰拍让巨物占 2/3 画幅；主角小、居中、背影；主体常压在下 1/3；极端特写与大远景交替</td></tr>
+      <tr><td>运镜</td><td>固定或极缓推/微漂移；不手持、不快速摇；爆点用径向模糊与单帧冲击</td></tr>
+      <tr><td>材质</td><td>湿鳞、水珠、盐雾、布料褶皱、绷带纤维；海水画成厚涂白沫而非透明水</td></tr>
+      <tr><td>剪辑</td><td>28.5s / 29 个单元，平均 0.98s；铺垫 1–2s 长镜，爆点 0.05–0.15s，余波 1.5–2.2s</td></tr>
+      <tr><td>文本</td><td>画面内零字幕、零贴纸；标题只在文案。我们要复用就必须自己做封面字/片头</td></tr>
+      <tr><td>声音</td><td>拳后近静音 1.2s → 14.25s 重击；坠落、涟漪各留一次静音；26.25s 抬升收尾</td></tr>
+      <tr><td>画幅</td><td>16:9 横屏；改竖屏不能裁切，需重构图（主角在下 1/3）</td></tr>
+    </table>
+
+    <h3>3.4 色板（抽帧目测近似）</h3>
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#4A9BD1"></div><div class="meta"><b>天空蓝</b><span>#4A9BD1</span></div></div>
+      <div class="sw"><div class="chip" style="background:#F2F4EF"></div><div class="meta"><b>积云白</b><span>#F2F4EF</span></div></div>
+      <div class="sw"><div class="chip" style="background:#45B3B8"></div><div class="meta"><b>海面青绿</b><span>#45B3B8</span></div></div>
+      <div class="sw"><div class="chip" style="background:#1C4A5E"></div><div class="meta"><b>深水阴影</b><span>#1C4A5E</span></div></div>
+      <div class="sw"><div class="chip" style="background:#E9F3F2"></div><div class="meta"><b>浪花白</b><span>#E9F3F2</span></div></div>
+      <div class="sw"><div class="chip" style="background:#33414F"></div><div class="meta"><b>龙鳞蓝灰</b><span>#33414F</span></div></div>
+      <div class="sw"><div class="chip" style="background:#F2A81C"></div><div class="meta"><b>龙眼金</b><span>#F2A81C</span></div></div>
+      <div class="sw"><div class="chip" style="background:#C0392B"></div><div class="meta"><b>虹膜红</b><span>#C0392B</span></div></div>
+      <div class="sw"><div class="chip" style="background:#E4592A"></div><div class="meta"><b>腰带橙红</b><span>#E4592A</span></div></div>
+      <div class="sw"><div class="chip" style="background:#C98C5F"></div><div class="meta"><b>肤色</b><span>#C98C5F</span></div></div>
+      <div class="sw"><div class="chip" style="background:#E4DCC4"></div><div class="meta"><b>米白裤</b><span>#E4DCC4</span></div></div>
+      <div class="sw"><div class="chip" style="background:#26313D"></div><div class="meta"><b>藏青上衣</b><span>#26313D</span></div></div>
+    </div>
+    <p class="note">说明：视频压缩与色彩范围会影响取样值，以上为目测近似，只作方向参考，不作色彩管理基准。</p>
+
+    <h3>3.5 要做 / 不要做</h3>
+    <div class="grid g2">
+      <div class="card">
+        <b style="color:var(--green)">要做</b>
+        <ul class="clean" style="margin-top:8px">
+          <li>巨物占画幅 2/3 以上，主角小且居中背影</li>
+          <li>用海、浪、云、涟漪当"力量显示器"</li>
+          <li>打前安排一个日常小动作</li>
+          <li>打后先拍环境，再拍人</li>
+          <li>保留一次"静音"作为反高潮</li>
+          <li>橙红腰带作为唯一高饱和暖色锚点</li>
+        </ul>
+      </div>
+      <div class="card">
+        <b style="color:var(--red)">不要做</b>
+        <ul class="clean" style="margin-top:8px">
+          <li>多回合对打、招式互拼</li>
+          <li>血、断肢、伤口、爆血雾</li>
+          <li>主角喊招式名 / 旁白解释</li>
+          <li>快速摇镜、手持、炫技转场</li>
+          <li>画面内字幕、贴纸、花字</li>
+          <li>3D 写实、塑料皮肤、CGI 感</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>3.6 可直接复用的风格 Token</h3>
+    <pre>2D hand-drawn anime film still, Japanese cel animation, clean bold line art,
+flat cel shading with painted highlights, Studio Ghibli-quality ocean and
+towering cumulus clouds, high-saturation teal-and-orange palette, strong
+midday sunlight, rim light, hard shadows, subtle film grain, cinematic 24fps,
+16:9, no text, no watermark, no logo</pre>
+    <p class="note">这是"风格锚"，不是完整提示词；具体镜头需再叠加角色锁、巨物锁、环境锁与动作/机位描述（见第 06 节）。</p>
+  </div>
+</section>
+
+<section id="shots">
+  <div class="wrap">
+    <h2><span class="no">04</span>镜头拆解草案</h2>
+    <p class="lead">按 4fps 抽帧逐格估读，29 个剪辑单元；时间码误差约 ±0.2s。缩略图取自对应镜头中点。景别/运镜为 B 级目视判断。</p>
+    <table class="shots">
+      <tr class="phase"><td colspan="4">A · 开场钩子（0–2.4s）｜不设片头，第一帧就是"人 vs 巨物"</td></tr>
+      <tr><td class="t"><img src="assets/s01.jpg" alt=""><span class="id">S01</span><span class="tc">0.00–0.70</span></td><td class="s"><b>大远景</b><br>低机位仰拍<br>极缓推</td><td>少年背对镜头立于礁石，海龙巨首从海面探出，海水从鳞甲倾泻；正午逆光、积云压顶。</td><td class="f">冷开场：体型差即钩子</td></tr>
+      <tr><td class="t"><img src="assets/s02.jpg" alt=""><span class="id">S02</span><span class="tc">0.70–1.15</span></td><td class="s"><b>大特写</b><br>固定微推</td><td>龙眼：金色虹膜、红色放射纹、竖瞳，周围是湿亮的蓝灰鳞片。</td><td class="f">威胁与材质锚点</td></tr>
+      <tr><td class="t"><img src="assets/s03.jpg" alt=""><span class="id">S03</span><span class="tc">1.15–1.45</span></td><td class="s"><b>近景</b><br>横移/跟随</td><td>龙首侧转，骨色角与背刺，水面反光。</td><td class="f">尺度与立体感</td></tr>
+      <tr><td class="t"><img src="assets/s04.jpg" alt=""><span class="id">S04</span><span class="tc">1.45–2.40</span></td><td class="s"><b>俯拍/水下</b><br>下摇入水</td><td>青绿海水中的漩涡环与暗色躯体。</td><td class="f">暗示龙体盘绕</td></tr>
+
+      <tr class="phase"><td colspan="4">B · 威胁升级（2.4–11.7s）｜特写堆质感，主角保持"不动"</td></tr>
+      <tr><td class="t"><img src="assets/s05.jpg" alt=""><span class="id">S05</span><span class="tc">2.40–3.75</span></td><td class="s"><b>水下中景</b><br>缓慢前推</td><td>光柱、海藻、暗色巨影掠过、气泡。</td><td class="f">空间纵深与不安</td></tr>
+      <tr><td class="t"><img src="assets/s06.jpg" alt=""><span class="id">S06</span><span class="tc">3.75–4.40</span></td><td class="s"><b>仰拍中景</b><br>上摇</td><td>水下仰拍水面：焦散光纹与白色泡沫流，画面偏抽象。</td><td class="f">能量积累</td></tr>
+      <tr><td class="t"><img src="assets/s07.jpg" alt=""><span class="id">S07</span><span class="tc">4.40–5.40</span></td><td class="s"><b>特写</b><br>微推</td><td>湿鳞、水珠、暗部高光；末尾切入口腔内侧。</td><td class="f">生物质感</td></tr>
+      <tr><td class="t"><img src="assets/s08.jpg" alt=""><span class="id">S08</span><span class="tc">5.40–5.75</span></td><td class="s"><b>中远景</b><br>固定</td><td>海蛇破水直立、张口，水幕与气泡环，背光剪影。</td><td class="f">威胁具象化</td></tr>
+      <tr><td class="t"><img src="assets/s09.jpg" alt=""><span class="id">S09</span><span class="tc">5.75–6.45</span></td><td class="s"><b>远景</b><br>固定</td><td>少年仍立于礁石，白浪拍礁。</td><td class="f">回扣开场：主角不动</td></tr>
+      <tr><td class="t"><img src="assets/s10.jpg" alt=""><span class="id">S10</span><span class="tc">6.45–6.85</span></td><td class="s"><b>特写</b><br>低机位固定</td><td>赤脚踩湿岩，浪沫掠过脚背。</td><td class="f">松弛感细节①；节奏点</td></tr>
+      <tr><td class="t"><img src="assets/s11.jpg" alt=""><span class="id">S11</span><span class="tc">6.85–7.60</span></td><td class="s"><b>中远景</b><br>横移</td><td>龙背/鳍破水，白浪翻涌。</td><td class="f">威胁移动</td></tr>
+      <tr><td class="t"><img src="assets/s12.jpg" alt=""><span class="id">S12</span><span class="tc">7.60–9.00</span></td><td class="s"><b>近景组接</b><br>快速切换</td><td>龙首破水、张口嘶吼、鳞片三连。</td><td class="f">压迫感升级</td></tr>
+      <tr><td class="t"><img src="assets/s13.jpg" alt=""><span class="id">S13</span><span class="tc">9.00–10.20</span></td><td class="s"><b>中景</b><br>侧向固定</td><td>少年侧身，橙腰带飘动，龙在身后。</td><td class="f">对峙关系</td></tr>
+      <tr><td class="t"><img src="assets/s14.jpg" alt=""><span class="id">S14</span><span class="tc">10.20–11.00</span></td><td class="s"><b>大特写</b><br>固定微推</td><td>正脸：白发、窄眼、平静；海水散景。</td><td class="f">情绪锚点：不紧张</td></tr>
+      <tr><td class="t"><img src="assets/s15.jpg" alt=""><span class="id">S15</span><span class="tc">11.00–11.70</span></td><td class="s"><b>中景</b><br>固定</td><td>少年与龙同框，体型差最大化。</td><td class="f">力量关系确认</td></tr>
+
+      <tr class="phase"><td colspan="4">C · 松弛与爆点（11.7–13.7s）｜全片唯一的"动作"只有 0.2s</td></tr>
+      <tr><td class="t"><img src="assets/s16.jpg" alt=""><span class="id">S16</span><span class="tc">11.70–12.15</span></td><td class="s"><b>大特写 ×3</b><br>固定</td><td>系橙腰带 → 缠白绷带的前臂 → 握拳；三个细节各约 0.15s。</td><td class="f">标题动作：我还没系好腰带</td></tr>
+      <tr><td class="t"><img src="assets/s17.jpg" alt=""><span class="id">S17</span><span class="tc">12.15–12.20</span></td><td class="s"><b>单帧</b><br>无</td><td>黑白高反差冲击帧：少年剪影 + 放射状速度线/飞溅。</td><td class="f">抽象化打击，省略接触点</td></tr>
+      <tr><td class="t"><img src="assets/s18.jpg" alt=""><span class="id">S18</span><span class="tc">12.20–12.35</span></td><td class="s"><b>中景</b><br>固定+径向模糊</td><td>右直拳完全伸展，腰带飞起，龙影在右。</td><td class="f">全片唯一明确动作帧</td></tr>
+      <tr><td class="t"><img src="assets/s19.jpg" alt=""><span class="id">S19</span><span class="tc">12.35–13.70</span></td><td class="s"><b>中远景</b><br>固定微推</td><td>水墙在少年面前升起成龙形，少年背影不动。</td><td class="f">力量可视化</td></tr>
+
+      <tr class="phase"><td colspan="4">D · 余波与留白（13.7–23.45s）｜用环境演完"结果"，人不再出手</td></tr>
+      <tr><td class="t"><img src="assets/s20.jpg" alt=""><span class="id">S20</span><span class="tc">13.70–15.20</span></td><td class="s"><b>大远景</b><br>低机位/多角度</td><td>巨浪墙与白沫，少年剪影。</td><td class="f">尺度升级</td></tr>
+      <tr><td class="t"><img src="assets/s21.jpg" alt=""><span class="id">S21</span><span class="tc">15.20–17.40</span></td><td class="s"><b>大远景空镜</b><br>固定/轻摇</td><td>巨浪墙崩塌、浪砸礁石、白沫与水汽。</td><td class="f">环境余波</td></tr>
+      <tr><td class="t"><img src="assets/s22.jpg" alt=""><span class="id">S22</span><span class="tc">17.40–18.40</span></td><td class="s"><b>大远景</b><br>固定</td><td>海天一线、积云、极简留白。</td><td class="f">呼吸/转场</td></tr>
+      <tr><td class="t"><img src="assets/s23.jpg" alt=""><span class="id">S23</span><span class="tc">18.40–20.00</span></td><td class="s"><b>大远景/俯拍</b><br>跟随下坠</td><td>黑点（龙）穿云坠落，逐渐接近海面。</td><td class="f">因果补全（省略式）</td></tr>
+      <tr><td class="t"><img src="assets/s24.jpg" alt=""><span class="id">S24</span><span class="tc">20.00–20.25</span></td><td class="s"><b>特写</b><br>快速</td><td>龙首触海，水花与运动模糊。</td><td class="f">二次冲击</td></tr>
+      <tr><td class="t"><img src="assets/s25.jpg" alt=""><span class="id">S25</span><span class="tc">20.25–22.40</span></td><td class="s"><b>大远景俯拍</b><br>高空固定</td><td>同心圆涟漪扩散，中央水柱升起。</td><td class="f">余波与"轻"</td></tr>
+      <tr><td class="t"><img src="assets/s26.jpg" alt=""><span class="id">S26</span><span class="tc">22.40–23.45</span></td><td class="s"><b>俯拍</b><br>固定</td><td>同一俯拍机位延续：水柱升高、涟漪外扩。</td><td class="f">平息</td></tr>
+
+      <tr class="phase"><td colspan="4">E · 日常收尾（23.45–28.5s）｜把战斗降回生活，留下海报帧</td></tr>
+      <tr><td class="t"><img src="assets/s27.jpg" alt=""><span class="id">S27</span><span class="tc">23.45–25.30</span></td><td class="s"><b>中景</b><br>固定</td><td>少年立于防波堤上系腰带（正面）。</td><td class="f">回到日常</td></tr>
+      <tr><td class="t"><img src="assets/s28.jpg" alt=""><span class="id">S28</span><span class="tc">25.30–25.95</span></td><td class="s"><b>大特写</b><br>微推</td><td>橙腰带缠绕、打结与绷带手部。</td><td class="f">细节回扣</td></tr>
+      <tr><td class="t"><img src="assets/s29.jpg" alt=""><span class="id">S29</span><span class="tc">25.95–28.50</span></td><td class="s"><b>大远景</b><br>缓推</td><td>少年背对镜头立于延伸入海的礁石上，远处云柱，脚边涟漪扩散。</td><td class="f">收尾海报帧</td></tr>
+    </table>
+    <p class="note">注：S16 实为三个连续大特写，为便于分镜合并为一行；S17 仅约 1 帧（24fps 下约 0.04s），实际靠后期插入最稳；S25/S26 为同一俯拍机位的延续，按声音与节奏拆为两段。剪辑点由 4fps 抽帧目视估读，AI 生成镜头内部本身有变形，边界可能有 ±0.2s 误差。</p>
+  </div>
+</section>
+
+<section id="rhythm">
+  <div class="wrap">
+    <h2><span class="no">05</span>节奏与声音：爆点之后反而静音</h2>
+    <p class="lead">这是本片最值得抄的一点：画面最炸的时候，声音被抽空。以下是原声轨实测包络（0.25s 窗），不是听感描述。</p>
+    <img class="chart" src="assets/audio_envelope.svg" alt="原声轨响度包络与剪辑点">
+    <div class="grid g3" style="margin-top:16px">
+      <div class="card"><b>拳后 1.2s 近静音</b><p class="muted" style="margin:6px 0 0">12.75–14.0s 掉到 −45～−60dB，水墙却在爆炸。反高潮制造"轻松"。</p></div>
+      <div class="card"><b>14.25s 重击</b><p class="muted" style="margin:6px 0 0">静音后第一声 −14.8dB，落在浪墙最高点，形成"迟到的冲击"。</p></div>
+      <div class="card"><b>两次留白</b><p class="muted" style="margin:6px 0 0">18.0–18.75s（坠落）、21.5–22.2s（涟漪）各静音一次，让尺度自己说话。</p></div>
+    </div>
+    <table style="margin-top:20px">
+      <tr><th style="width:170px">指标</th><th>实测</th><th style="width:70px">等级</th></tr>
+      <tr><td>整体响度</td><td>−19.4 LUFS（短剧/短视频常见区间）</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>动态范围</td><td>LRA 8.0 LU；True Peak −2.6 dBFS</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>静音窗口</td><td>13.04–13.81s / 21.76–22.22s / 28.76s 起（片尾）</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>能量峰值</td><td>14.25s（−14.8dB）</td><td><span class="tag a">A</span></td></tr>
+      <tr><td>音频构成</td><td>原声 28s；是否含人声/旁白/具体音效层未听辨</td><td><span class="tag c">C</span></td></tr>
+    </table>
+    <p class="note">节奏曲线：慢（0–6s）→ 慢中带压（6–11.7s）→ 更慢（系腰带）→ 极快（0.2s 拳）→ 慢（余波）→ 极快（0.25s 坠海）→ 慢（收尾）。两次"快"都被"慢"包住，这就是"松弛"的结构来源。</p>
+  </div>
+</section>
+
+<section id="prompts">
+  <div class="wrap">
+    <h2><span class="no">06</span>Kling 4.5 提示词草案</h2>
+    <p class="lead">提示词以英文为主（模型更稳），中文为释义。角色外观来自抽帧目视 <span class="tag b">B</span>；模型行为与参数为建议 <span class="tag c">C</span>，需实测。</p>
+
+    <h3>6.1 全局风格锚 <span class="tag b">B</span></h3>
+    <pre>2D hand-drawn anime film still, Japanese cel animation, clean bold line art,
+flat cel shading with painted highlights, Studio Ghibli-quality ocean and
+towering cumulus clouds, high-saturation teal-and-orange palette, strong
+midday sunlight, rim light, hard shadows, subtle film grain, cinematic 24fps,
+16:9, no text, no watermark, no logo</pre>
+
+    <h3>6.2 角色锁与巨物锁 <span class="tag b">B</span></h3>
+    <pre>CHARACTER: a lean teenage boy, tan skin, spiky platinum-white hair, sharp narrow
+dark eyes, calm expression; navy sleeveless tank top, cream-white cropped hakama
+pants, barefoot, white bandage wraps on both forearms, vivid orange-red sash tied
+at the waist
+
+MONSTER: a colossal sea serpent dragon, dark slate-blue scales, pale bone-colored
+horns and dorsal spikes, glowing amber slit-pupil eyes, water streaming off its
+body, Godzilla-scale mass</pre>
+    <p class="note">这两段是"角色一致性"的核心。每次生成都整段带上；不要只写"white-haired boy"，否则发型与服装会漂移。</p>
+
+    <h3>6.3 关键镜头提示词（6 条，可直接投）</h3>
+    <table>
+      <tr><th style="width:60px">镜头</th><th>Prompt</th></tr>
+      <tr><td class="mono">S01</td><td>Wide low-angle shot from behind: a small boy stands on a wet rock at the shoreline facing a colossal sea dragon rising from a turquoise ocean, waterfalls pouring off its scaled body; huge white cumulus clouds, bright noon sun, backlit silhouette; camera slowly pushes in; epic scale contrast, 16:9</td></tr>
+      <tr><td class="mono">S02</td><td>Extreme macro close-up of a dragon's amber eye, crimson radial iris fibers, vertical slit pupil, wet slate-blue scales around it, sunlight glinting on the wet surface, shallow depth of field, slow push-in, 16:9</td></tr>
+      <tr><td class="mono">S10</td><td>Extreme close-up of bare feet stepping onto wet dark rock, sea foam washing around the toes, low camera angle, water droplets, hard midday sunlight, shallow focus, 16:9</td></tr>
+      <tr><td class="mono">S16</td><td>Tight close-up of hands tying a vivid orange-red sash around the waist, white bandage-wrapped forearms, fabric folds, calm deliberate motion, bright sunlight, shallow depth of field, face not visible, 16:9</td></tr>
+      <tr><td class="mono">S18</td><td>Medium shot: a boy throws a single straight right punch, arm fully extended, torso twisted, orange sash flying, bare feet planted wide on the rock; the dark mass of a sea dragon on the right; radial speed lines, motion blur, impact distortion, 16:9</td></tr>
+      <tr><td class="mono">S29</td><td>Extreme wide shot from behind: the boy stands on a narrow dark stone breakwater stretching into the sea, orange sash drifting in the wind, concentric ripples spreading around the rocks, a towering cumulus column on the horizon, serene mood, slow push-in, 16:9</td></tr>
+    </table>
+
+    <h3>6.4 负面提示词</h3>
+    <pre>3D render, CGI, photorealistic, plastic skin, extra fingers, deformed hands,
+text, watermark, subtitles, logo, blood, gore, low resolution, blurry, jitter,
+character morphing, inconsistent costume</pre>
+
+    <h3>6.5 参数与后期建议 <span class="tag c">C</span></h3>
+    <ul class="clean">
+      <li><b>画幅</b>：16:9；若做竖屏，重写构图（巨物占上 2/3，主角下 1/3），不要直接裁。</li>
+      <li><b>片段长度</b>：常规 5s/条；爆点 S17–S18 用 3–5s 生成后剪出 0.2s。</li>
+      <li><b>运镜</b>：固定或极缓推；不要在生成里做快速摇镜，爆点的径向模糊交给后期。</li>
+      <li><b>运动强度</b>：S01/S10/S16/S29 低；S18 高；S19 中低（水墙要"慢而大"）。</li>
+      <li><b>后期必做</b>：黑白冲击帧（S17 单帧插入）、放射速度线、水花/盐雾增强、封面字。</li>
+      <li><b>音效</b>：按 12.7s 抽空 → 14.25s 重击 → 26.25s 抬升的曲线做，不要全程铺满 BGM。</li>
+    </ul>
+
+    <div class="warn" style="margin-top:18px"><b>风险提示：</b>原片角色是「白发少年 + 橙腰带 + 近海之王」的组合，视觉上接近《海贼王》路飞五档与近海之王母题（评论区也有人指认），但作者未声明 IP。我们要商用/发布，建议做角色差异化（发色、服装、巨物物种、腰带颜色）或明确取得授权，避免 IP 风险。</div>
+  </div>
+</section>
+
+<section id="recipe">
+  <div class="wrap">
+    <h2><span class="no">07</span>如果我们照着做：三步生产建议</h2>
+    <div class="grid g3">
+      <div class="card"><b>Step 1 · 定骨架</b><p class="muted" style="margin:6px 0 0">先写 6 拍：巨物压场 → 威胁升级 → 松弛小动作 → 省略一击 → 余波留白 → 日常收尾。每拍只留 1 个信息点。</p></div>
+      <div class="card"><b>Step 2 · 生成 6 个锚点镜头</b><p class="muted" style="margin:6px 0 0">S01（人vs巨物）、S02（眼）、S10（脚）、S16（手）、S18（拳）、S29（背影）。先跑这 6 条验证风格一致性，再补中间镜头。</p></div>
+      <div class="card"><b>Step 3 · 后期造"松弛"</b><p class="muted" style="margin:6px 0 0">单帧黑白冲击、抽空 1.2s 声音、水墙慢放、结尾留 3s 静止。画质之外，这四件事决定像不像。</p></div>
+    </div>
+    <p class="note">建议先做 15s 版（6 拍各 1 镜）验证，再扩到 28s。不要一上来就生成 29 个镜头。</p>
+  </div>
+</section>
+
+<section id="gaps">
+  <div class="wrap">
+    <h2><span class="no">08</span>需要你拍板的缺失项</h2>
+    <p class="lead">前 3 项会直接改变分镜与提示词结构，建议先定；其余可在预研阶段并行确认。</p>
+    <div class="q"><span class="p blocking">BLOCKING</span><div><b>画幅与投放</b>：沿用 16:9 横屏（原片），还是改 9:16 竖屏投抖音？竖屏必须重新构图，不能裁切。</div></div>
+    <div class="q"><span class="p blocking">BLOCKING</span><div><b>母题是否沿用</b>：继续"少年 vs 海龙 + 系腰带"，还是只借风格与节奏、换题材？若沿用，需确认角色差异化方案以规避《海贼王》视觉相似风险。</div></div>
+    <div class="q"><span class="p blocking">BLOCKING</span><div><b>生产边界</b>：允许后期介入（冲击帧/速度线/合成/字幕），还是要求纯模型直出？这决定提示词写法与验收标准。</div></div>
+    <div class="q"><span class="p high">HIGH</span><div><b>时长目标</b>：15s / 28s / 45s？</div></div>
+    <div class="q"><span class="p high">HIGH</span><div><b>声音</b>：是否需要人声/旁白/原创音效？BGM 版权来源？</div></div>
+    <div class="q"><span class="p high">HIGH</span><div><b>角色参考</b>：能否提供三视图/表情/服装细节？没有的话，我们先出角色设定图再生成。</div></div>
+    <div class="q"><span class="p medium">MEDIUM</span><div><b>交付规格</b>：1080p 还是 4K？24fps 是否固定？</div></div>
+    <div class="q"><span class="p medium">MEDIUM</span><div><b>预算与候选数</b>：单镜头生成几条候选？总预算上限？（需与成本控制 Agent 对齐）</div></div>
+    <div class="q"><span class="p medium">MEDIUM</span><div><b>系列化</b>：是否做第 1/2 集、统一片头片尾？</div></div>
+    <div class="q"><span class="p medium">MEDIUM</span><div><b>验收阈值</b>：动作流畅度、手部、脸部一致性、镜头稳定性的可量化标准？（需与质量审核 Agent 对齐）</div></div>
+  </div>
+</section>
+
+<section id="evidence">
+  <div class="wrap">
+    <h2><span class="no">09</span>证据、不确定性与来源</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3 style="margin-top:0">可以当作事实</h3>
+        <ul class="clean">
+          <li>作者、标题、话题、发布时间、互动、时长、分辨率、帧率、音乐名</li>
+          <li>画面内无字幕/贴纸；仅有平台水印与片尾卡</li>
+          <li>29 个剪辑单元、两次明显静音、14.25s 能量峰值</li>
+          <li>片中确实出现：白发少年、橙腰带、绷带、赤脚、海龙、水墙、天空坠落、海面涟漪</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">仍是推断 / 未知</h3>
+        <ul class="clean">
+          <li>具体生成工具链（是否 Kling 4.5、是否用首帧图、后期占比）</li>
+          <li>音频中是否有人声/旁白，BGM 与音效的具体来源</li>
+          <li>角色是否原创、与《海贼王》的关系（仅观感与评论联想）</li>
+          <li>色值为目测近似；镜头时间码 ±0.2s</li>
+          <li>播放量、完播率等后台数据</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>原始来源</h3>
+    <div class="src">
+      <a href="https://v.douyin.com/JqY_NZeRgag/" target="_blank" rel="noreferrer">抖音短链：https://v.douyin.com/JqY_NZeRgag/</a>
+      <a href="https://www.iesdouyin.com/share/video/7719582882943028520/" target="_blank" rel="noreferrer">分享页（SSR 元数据）：https://www.iesdouyin.com/share/video/7719582882943028520/</a>
+      <a href="https://www.douyin.com/video/7719582882943028520" target="_blank" rel="noreferrer">作品页：https://www.douyin.com/video/7719582882943028520</a>
+      <span class="dim">本地证据：assets/ 下 29 张镜头缩略图、4 张抽帧总览、1 张响度包络、1 份 720p 带水印参考片。</span>
+    </div>
+    <p class="note">本页仅用于内部风格研究；参考片与截图版权归原作者所有，不对外分发、不用于训练或商用再发布。未调用任何付费视频生成接口，未虚构观看结果；未获取的画面信息均标注为推断。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    视频策划导演 · AI Video Studio / 风格基准 v0.1 · 生成于 2026-12-17 · 机器可读版：<a href="kling45-style-card.json">kling45-style-card.json</a>
+  </div>
+</footer>
+
+</body>
+</html>

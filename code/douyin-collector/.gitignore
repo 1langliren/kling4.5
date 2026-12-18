@@ -1,0 +1,12 @@
+.venv/
+.venv-dev/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+data/
+data-*/
+config.toml
