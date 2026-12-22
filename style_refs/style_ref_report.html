@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>《纸扎巷 7 号》视觉方向 · 公开对标片单（2026-12-22）</title>
+<style>
+  :root{
+    --ink:#1C1C1C; --paper:#F1E8D8; --cinnabar:#B23A2E; --indigo:#2F4A57; --ochre:#A9714B;
+    --line:#d9cfbd; --muted:#6f665c; --bg:#faf6ee;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.65;}
+  .wrap{max-width:1180px;margin:0 auto;padding:40px 28px 80px}
+  header.hero{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:26px}
+  .kicker{font-size:13px;letter-spacing:.18em;color:var(--cinnabar);text-transform:uppercase;margin-bottom:8px}
+  h1{font-size:32px;line-height:1.3;margin:0 0 10px;font-weight:700}
+  .sub{color:var(--muted);font-size:14px}
+  h2{font-size:21px;margin:44px 0 14px;padding-left:12px;border-left:5px solid var(--cinnabar)}
+  h3{font-size:16px;margin:0 0 6px}
+  p{margin:8px 0}
+  .grid6{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:16px 0 6px}
+  .crit{background:#fff;border:1px solid var(--line);border-radius:3px;padding:10px 12px;font-size:13px}
+  .crit b{display:block;font-size:12px;color:var(--cinnabar);letter-spacing:.08em;margin-bottom:4px}
+  .swatches{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0;font-size:12px;color:var(--muted)}
+  .sw{display:flex;align-items:center;gap:6px}
+  .sw i{width:26px;height:26px;display:inline-block;border:1px solid #00000022;border-radius:2px}
+  .verdict{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--cinnabar);padding:18px 20px;margin:22px 0}
+  .verdict p{margin:6px 0}
+  .verdict .big{font-size:17px;font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;margin:14px 0}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:var(--paper);font-weight:700;font-size:12px;letter-spacing:.04em}
+  td.num{text-align:center;font-variant-numeric:tabular-nums}
+  tr:nth-child(even) td{background:#fdfbf6}
+  .tag{display:inline-block;font-size:11px;padding:1px 6px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);margin-right:4px}
+  .tag.grade-A{border-color:#B23A2E;color:#B23A2E}
+  .tag.grade-B{border-color:var(--indigo);color:var(--indigo)}
+  .tag.grade-C{border-color:var(--ochre);color:var(--ochre)}
+  .tag.yes{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:0 0 18px;margin:26px 0;overflow:hidden}
+  .card-hd{padding:14px 18px 10px;border-bottom:1px solid var(--line);background:#fdfbf6}
+  .card-hd .rank{font-size:12px;color:var(--cinnabar);letter-spacing:.12em}
+  .card img{width:auto;max-width:100%;max-height:580px;display:block;margin:0 auto;background:#f6f2e9;border-bottom:1px solid var(--line)}
+  .card .body{padding:14px 18px 0}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:8px 18px;font-size:12.5px;color:var(--muted);margin:0 0 12px}
+  .meta>div{min-width:0;overflow-wrap:anywhere}
+  .meta .wide{grid-column:span 2}
+  .meta b{color:var(--ink);font-weight:600}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.two{grid-template-columns:1fr}}
+  .box{border-top:1px dashed var(--line);padding-top:10px;font-size:13.5px}
+  .box h4{margin:0 0 6px;font-size:13px;letter-spacing:.06em;color:var(--indigo)}
+  .box.diff h4{color:var(--cinnabar)}
+  ul{margin:6px 0 0;padding-left:18px}
+  li{margin:3px 0}
+  .mini{font-size:12px;color:var(--muted)}
+  code{background:#efe9dc;padding:1px 5px;border-radius:3px;font-size:12px}
+  footer{margin-top:50px;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--muted)}
+  .note{background:#fff;border:1px solid var(--line);padding:12px 16px;font-size:13px;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">R09 公开案例库 · 视觉对标专项</div>
+  <h1>《纸扎巷 7 号》视觉方向：公开作品对标片单</h1>
+  <div class="sub">检索与实测日期：2026-12-22（CST）｜执行：视频知识库管理员｜来源：LibTV 挑战赛 9006 记录（119 条）+ B 站公开 API + 灵芽/抖音短链核验｜<b>仅内部参考，不再分发</b></div>
+</header>
+
+<h2>0. 判定基准（逐条对照的 6 条硬指标）</h2>
+<div class="grid6">
+  <div class="crit"><b>① 线条与纸</b>单线白描勾边 + 宣纸底 <code>#F1E8D8</code>，平涂、无渐变、无 3D 光</div>
+  <div class="crit"><b>② 墨色与彩色</b>墨黑 <code>#1C1C1C</code> + 纸白为主；朱砂/赭石只做点缀，单帧彩色 ≤15%</div>
+  <div class="crit"><b>③ 角色</b>墨块小妖 / 纸人，非写实动物、非三维角色</div>
+  <div class="crit"><b>④ 场景</b>老巷、纸扎铺、堂屋、民俗器物</div>
+  <div class="crit"><b>⑤ 画幅与片长</b>9:16 竖屏（可裁）；30–45 秒；单元短剧</div>
+  <div class="crit"><b>⑥ 镜头</b>低饱和、留白、固定机位、1.5–3.5 秒短镜、硬切</div>
+</div>
+<div class="swatches">
+  <span class="sw"><i style="background:#F1E8D8"></i>纸白 #F1E8D8</span>
+  <span class="sw"><i style="background:#1C1C1C"></i>墨黑 #1C1C1C</span>
+  <span class="sw"><i style="background:#B23A2E"></i>朱砂 #B23A2E</span>
+  <span class="sw"><i style="background:#2F4A57"></i>靛青 #2F4A57</span>
+  <span class="sw"><i style="background:#A9714B"></i>赭石 #A9714B</span>
+</div>
+
+<h2>1. 结论（先看这段）</h2>
+<div class="verdict">
+  <p class="big">没有同款。现有公开作品里，找不到“宣纸白描 + 墨块小妖 + 老巷纸扎铺 + 9:16 / 30–45 秒”六条同时成立的片子。</p>
+  <p><b>单条最接近：</b>B 站《村居》（中国风动画，2021）——水墨纸白、彩色实测 14.0%、水墨娃娃角色、固定机位长镜；但它 16:9、66 秒、720p、手绘非 AI。</p>
+  <p><b>“我们真做得出来吗”的对标：</b>LibTV《光影之间》（可灵 4.5、45 秒、实测彩色 0.1%、纯纸白底）证明模型能整片守住墨黑+纸白；《龙须面》证明工笔勾线+宣纸颗粒+民俗器物也能在 45 秒里立住。两者失败点都在“彩色用量”和“角色可爱化”。</p>
+  <p><b>画幅唯一对上的一条：</b>LibTV《赠伞》——9:16 + 45 秒 + 水墨 + 朱红点缀，但彩色 33.0%、人物写实、运镜大片化。</p>
+</div>
+
+<h2>2. 排序总表（按六轴匹配分）</h2>
+<table>
+<thead>
+<tr><th>#</th><th>作品 / 作者</th><th>平台</th><th>时长</th><th>画幅</th><th>彩色实测<br>（LAB C*&gt;18）</th><th>①线纸</th><th>②墨色</th><th>③角色</th><th>④场景</th><th>⑤画幅片长</th><th>⑥镜头</th><th>合计<br>/12</th><th>证据</th><th>参考片</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">1</td><td><b>《村居》</b>／中国风动画</td><td>B 站</td><td class="num">66s</td><td>1280×720<br>16:9</td><td class="num"><b>14.0%</b></td><td class="num">2</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num"><b>9</b></td><td><span class="tag grade-A">A</span></td><td><span class="tag">否（非 AI）</span></td></tr>
+<tr><td class="num">2</td><td><b>《缸中之鼠》</b>／略略略-b-</td><td>B 站</td><td class="num">301s</td><td>1920×1080<br>16:9</td><td class="num">4.4%</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">2</td><td class="num"><b>8</b></td><td><span class="tag grade-A">A</span></td><td><span class="tag yes">是</span></td></tr>
+<tr><td class="num">3</td><td><b>《采莲子》</b>／彩Ayaaa</td><td>B 站</td><td class="num">142s</td><td>1280×720<br>16:9</td><td class="num">2.3%</td><td class="num">2</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">0</td><td class="num">1</td><td class="num"><b>7</b></td><td><span class="tag grade-B">B</span></td><td><span class="tag">否</span></td></tr>
+<tr><td class="num">4</td><td><b>《龙须面》</b>／章鱼小丸子</td><td>LibTV<br>可灵 4.5</td><td class="num">45.0s</td><td>1696×960<br>16:9</td><td class="num">62.1%</td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num"><b>6</b></td><td><span class="tag grade-A">A</span></td><td><span class="tag yes">是</span></td></tr>
+<tr><td class="num">5</td><td><b>《怪兽小馆》</b>／官方预告</td><td>B 站</td><td class="num">56s</td><td>1920×1080<br>16:9</td><td class="num">21.2%</td><td class="num">1</td><td class="num">0</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num"><b>6</b></td><td><span class="tag grade-B">B</span></td><td><span class="tag">否（仅题材）</span></td></tr>
+<tr><td class="num">6</td><td><b>《生死宴》</b>／瓜可夫斯基</td><td>LibTV</td><td class="num">385.6s</td><td>3360×1440<br>21:9</td><td class="num">12.6%</td><td class="num">1</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="num">0</td><td class="num">1</td><td class="num"><b>6</b></td><td><span class="tag grade-A">A</span></td><td><span class="tag">否（太长）</span></td></tr>
+<tr><td class="num">7</td><td><b>《赠伞》</b>（画布 1）／硅基观察员</td><td>LibTV<br>可灵 4.5</td><td class="num">45.0s</td><td><b>480×848<br>9:16</b></td><td class="num">33.0%</td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">1</td><td class="num"><b>2</b></td><td class="num">1</td><td class="num"><b>5</b></td><td><span class="tag grade-A">A</span></td><td><span class="tag yes">是</span></td></tr>
+<tr><td class="num">8</td><td><b>《光影之间》</b>／187****0103</td><td>LibTV<br>可灵 4.5</td><td class="num">45.0s</td><td>1888×1072<br>16:9</td><td class="num"><b>0.1%</b></td><td class="num">1</td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">1</td><td class="num">1</td><td class="num"><b>4</b></td><td><span class="tag grade-A">A</span></td><td><span class="tag yes">是</span></td></tr>
+</tbody>
+</table>
+<p class="mini">打分口径：每一项 0 / 1 / 2（0＝不符合，1＝部分符合，2＝基本符合）。②“墨色”一栏用实测彩色占比判定：≤15% 记 2 分，15–35% 记 1 分，&gt;35% 记 0 分。⑤画幅片长：9:16 且 30–45s 记 2 分，只中一项记 1 分。彩色占比为在时间轴上等距抽取 5–6 帧、转 CIELAB 后统计 <code>C*&gt;18</code> 像素占比的均值（宣纸米白的 C*≈10，朱砂 C*≈45，因此米白底不会被误计为彩色）。</p>
+
+<h2>3. 逐条明细（按匹配度排序）</h2>
+
+<!-- 1 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">01 · 匹配分 9/12 · 单条最接近</div>
+    <h3>《村居》古诗意境 · 中国风水墨动画</h3>
+    <div class="mini">B 站 · 中国风动画 · 2021-03-17 · 66 秒 · 1280×720 · 播放 2.38 万</div>
+  </div>
+  <img src="frames/s1_cunju.jpg" alt="村居 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.bilibili.com/video/BV1Up4y1h7bD</div>
+      <div><b>彩色实测</b><br>14.0%（暖色 3.0%）</div>
+      <div><b>平均明度</b><br>L*=60.5（纸白占比高）</div>
+      <div><b>证据等级</b><br>A（抽 6 帧实看 + 实测）</div>
+      <div><b>参考片</b><br>否（手绘非 AI，但画法可当基准）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>纸白+墨</b>：整片以米白纸底承墨，无环境光、无渐变，唯一的彩色是杨柳的芽绿与桃花的淡红——形态上非常接近“彩色不是上色，是点名”。</li>
+          <li><b>彩色占比</b>：14.0%，正好压在我们 ≤15% 的红线上，是目前找到的最接近的实测量级。</li>
+          <li><b>角色</b>：水墨娃娃（散学儿童、撑船老翁），造型是墨块+几笔勾线，不是写实照片、不是三维。</li>
+          <li><b>镜头</b>：固定机位为主，单镜长、留白大，右上留白处压竖排诗句，与我们的字幕区思路一致。</li>
+          <li><b>场景</b>：村舍、竹林、荷塘、纸鸢——民俗生活器物齐备。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>不是“单线白描”</b>：它靠水墨晕染出体积（荷叶、柳枝是湿笔），我们不勾粗轮廓线，它的“线”是笔锋收出来的，没有外轮廓 4–6px 的墨线骨架。</li>
+          <li><b>没有妖</b>：角色全是人，缺“墨团”“阿纸”这种拟物化的核心记忆点。</li>
+          <li><b>叙事是诗意图</b>：一诗一景的抒情拼接，没有“异常→误会升级→反转”的单元剧结构，不能当结构参考。</li>
+          <li><b>规格</b>：16:9 横屏、66 秒、720p；我们要 9:16 / 30–45 秒 / 1080p，构图与节奏都要重做。</li>
+          <li><b>色彩逻辑</b>：它的绿与红是“环境色”，我们的朱砂是“符号色”（妖气、关键道具），用法不同。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">02 · 匹配分 8/12 · 角色形态最接近</div>
+    <h3>《缸中之鼠》——让八大山人的小鼠动起来</h3>
+    <div class="mini">B 站 · 略略略-b- · 2025-07-25 · 5 分 01 秒 · 1920×1080 · 播放 1.28 万 · 第七届寻光小宇宙奖</div>
+  </div>
+  <img src="frames/s2_gangzhongzhishu.jpg" alt="缸中之鼠 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.bilibili.com/video/BV1CKbQz3E7n</div>
+      <div><b>彩色实测</b><br>4.4%（暖色 1.9%）</div>
+      <div><b>平均明度</b><br>L*=40.6（墨块占多）</div>
+      <div><b>证据等级</b><br>A（抽 6 帧实看 + 作者自述）</div>
+      <div><b>参考片</b><br><span class="tag yes">是</span>（角色形态参考）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>“墨块小妖”有直接先例</b>：作者明说取材八大山人《鼠瓜图》，把宣纸上的写意小鼠直接做成主角——一只墨团加两点眼睛、一根尾巴，和“墨团”的造型语言是同一套。</li>
+          <li><b>彩色 4.4%</b>：全片几乎纯墨，只有极少量朱印/绿点，是我们想要的“墨黑+纸白”量级。</li>
+          <li><b>表演</b>：靠身体形变与停顿演情绪，不靠台词，符合“台词 ≤120 字、画面承担叙事”的设想。</li>
+          <li><b>构图</b>：大量留白 + 竖排毛笔字幕，画面经常只占中间一小块。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>时长完全不对</b>：5 分钟实验动画，是“一只鼠的一生”式的散文，不是 30–45 秒单元剧。</li>
+          <li><b>场景不在巷子里</b>：罐中、案上、纸面——没有老巷/纸扎铺/堂屋的空间纵深。</li>
+          <li><b>笔法是写意不是白描</b>：墨随笔走、有浓淡渗化，我们要的是等粗勾线 + 平涂。</li>
+          <li><b>镜头语言</b>：偏“画册翻页”式的静帧推移，缺少我们要的正反打与 1.5–3.5 秒硬切节奏。</li>
+          <li><b>无系列化</b>：单片作品，没有“每集一个新妖怪租客”的可持续结构。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">03 · 匹配分 7/12 · 彩色控制参考</div>
+    <h3>《采莲子》</h3>
+    <div class="mini">B 站 · 彩Ayaaa · 2022-05-14 · 2 分 22 秒 · 1280×720 · 播放 12.49 万 · 民族元素动画课程作业</div>
+  </div>
+  <img src="frames/s6_cailianzi.jpg" alt="采莲子 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.bilibili.com/video/BV1gF411L7Tf</div>
+      <div><b>彩色实测</b><br>2.3%（暖色 2.2%）</div>
+      <div><b>平均明度</b><br>L*=75.7（近纸白）</div>
+      <div><b>证据等级</b><br>B（实看抽帧，作者仅一句简介）</div>
+      <div><b>参考片</b><br>否（次级）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>明度结构最像我们</b>：整片以接近纸白的底面为主（L*=75.7），墨色只做结构与前景，画面天然“亮、空、透”。</li>
+          <li><b>彩色 2.3%</b>：只有人物腮红和一两点花色，是“点缀”的教科书级用量。</li>
+          <li><b>留白与字幕</b>：竖排诗句压在留白处，不抢画面，和我们的字幕规范同路。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>人物是写实比例</b>：仕女头身比接近真人、有真实眼睛，属于“人”，不是“纸人/墨块”。</li>
+          <li><b>湿笔晕染</b>：荷叶是大面积水墨渗化，我们要平涂+硬边。</li>
+          <li><b>规格</b>：2 分 22 秒、16:9、课程作业（无系列化设计）。</li>
+          <li><b>没有志怪/妖怪元素</b>，气质是古诗词抒情。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">04 · 匹配分 6/12 · 笔法与材质最接近（可灵 4.5 直出）</div>
+    <h3>《龙须面》</h3>
+    <div class="mini">LibTV · 章鱼小丸子 · 2026-12-17 · 45.0 秒 · 1696×960 · 可灵 4.5 · 单镜 480p 生成</div>
+  </div>
+  <img src="frames/s3_longxumian.jpg" alt="龙须面 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.libtv.com/detail/8da6faff275c43b2a4229bdccd7fc0a3</div>
+      <div class="wide"><b>抖音同源</b><br>https://v.douyin.com/8IJaoiClrrM/（短链可解析，作品页需登录）</div>
+      <div><b>彩色实测</b><br>62.1%（暖色 61.1%）</div>
+      <div><b>证据等级</b><br>A（实看 + 作者完整美术自述）</div>
+      <div><b>参考片</b><br><span class="tag yes">是</span></div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>作者的美术目标与我们几乎重合</b>：自述“木版年画的色彩、传统工笔画的线条、青花瓷上的山水、宣纸的颗粒质感、老动画里大胆的夸张变形”。</li>
+          <li><b>勾线+平涂成立</b>：人物、龙、碗沿都有清晰的单线勾边，色块平涂不渐变——证明可灵 4.5 能守住“线在、面平”。</li>
+          <li><b>场景是民俗器物</b>：雪夜老巷、收摊的面摊、青花瓷碗、卤牛肉、筷子当兵器——和“纸扎铺/堂屋/民俗器物”是同一类舞台。</li>
+          <li><b>片长 45 秒</b>，与我们的主线规格一致。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>彩色严重超标</b>：实测 62.1%，橙蓝对比强烈；我们的红线是 ≤15%，差距是 4 倍量级。</li>
+          <li><b>角色是写实老人</b>：皱纹、胡须、鼻头都写实，情绪的可爱度来自“夸张表情”而不是“造型简化”。</li>
+          <li><b>镜头是电影化的</b>：俯冲、环绕、大远景推拉，我们要 80% 固定机位 + 轻微推近。</li>
+          <li><b>16:9 横构图</b>，主体常横向铺开；竖屏需要重排成高低差构图。</li>
+          <li><b>单镜信息量过大</b>：一镜里塞追逃、决斗、山河，我们要“一镜一件事”。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 5 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">05 · 匹配分 6/12 · 题材与单元结构最接近</div>
+    <h3>《怪兽小馆》定档预告</h3>
+    <div class="mini">B 站 · 怪兽小馆动画官方 · 2023-06-22 · 56 秒 · 1920×1080 · 播放 2.04 万</div>
+  </div>
+  <img src="frames/s8_guaiwuxiaoguan.jpg" alt="怪兽小馆 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.bilibili.com/video/BV16g4y1K7wK</div>
+      <div><b>彩色实测</b><br>21.2%（暖色 8.9%）</div>
+      <div><b>平均明度</b><br>L*=73.7</div>
+      <div><b>证据等级</b><br>B（实看抽帧 + 官方简介）</div>
+      <div><b>参考片</b><br>否（只借题材与结构）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>就是“妖怪开店”的日常单元剧</b>：擅长妖界美食的女孩 + 一群妖怪客人，每周一集，和“纸扎巷 7 号 = 妖怪合租屋”是同一种内容模型。</li>
+          <li><b>角色非写实非 3D</b>：店长、青蛙、黑猫都是 2D 平涂的萌怪造型，靠比例与色块立性格。</li>
+          <li><b>片长 56 秒</b>，接近我们副线（45–75 秒）的量级。</li>
+          <li><b>场景是“小店”</b>：灶台、柜台、碗碟，器物密度高，和我们“纸扎铺/堂屋”的美术工作量同级。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>配色是日式绘本</b>：粉、奶绿、暖黄，高饱和高明度，没有墨色系统，和“墨黑+纸白”是两个体系。</li>
+          <li><b>无线描</b>：色块直接塑形，边缘是软边或色块交界，我们要 4–6px 墨线骨架。</li>
+          <li><b>是番剧预告</b>：快剪、无完整单集叙事，不能当“30–45 秒一集”的节奏样板。</li>
+          <li><b>无志怪气质</b>：纯治愈喜剧，缺“不对劲”的民俗阴翳（我们副线需要的）。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 6 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">06 · 匹配分 6/12 · 工笔留白完成度最高</div>
+    <h3>《生死宴》</h3>
+    <div class="mini">LibTV · 瓜可夫斯基 · 2026-12-16 · 6 分 25 秒 · 3360×1440（21:9）· 非可灵（Seedance 2.5 + 514 张静帧）</div>
+  </div>
+  <img src="frames/s7_shengsisyan.jpg" alt="生死宴 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.libtv.com/detail/8c3ca78be09b4f62bc1685bce7739ad0</div>
+      <div class="wide"><b>小红书同源</b><br>https://xhslink.com/o/XdSucu9h3L（需登录）</div>
+      <div><b>彩色实测</b><br>12.6%（暖色 12.6%）</div>
+      <div><b>证据等级</b><br>A（实看 + 作者美学自述）</div>
+      <div><b>参考片</b><br>否（体量与生产路径不同）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>彩色 12.6%</b>：在 ≤15% 之内，且是“工笔设色 + 大量留白”，彩色集中在宴席器物上，属于点染而非满涂。</li>
+          <li><b>场景就是民俗器物展</b>：宴席、碗盏、供桌、纸钱、红烛——和我们“纸扎铺/堂屋”的器物语言高度同源。</li>
+          <li><b>作者自述的画法</b>：中国传统绘画为根、东方留白 + 工笔设色 + 长卷构图，二维动画表达。</li>
+          <li><b>明暗克制</b>：暗部靠墨色压，不靠打光。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>体量是长片</b>：6 分半、21:9 长卷，镜头是“卷轴横移”，我们要竖屏短切。</li>
+          <li><b>角色是神祇与凡人</b>：工笔人物，比例写实、衣纹繁复，没有萌怪化。</li>
+          <li><b>生产路径不同</b>：514 张图像节点 + Seedance 2.5 拼出，不是可灵 4.5 单模型直出，成本结构不能照搬。</li>
+          <li><b>气质偏肃穆</b>：幽冥/天界的宏大叙事，不是“小妖交房租”的日常荒诞。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 7 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">07 · 匹配分 5/12 · 画幅与片长唯一同时对上（可灵 4.5 直出）</div>
+    <h3>《赠伞》（画布 1）</h3>
+    <div class="mini">LibTV · 硅基观察员 · 2026-12-17 · 45.0 秒 · 480×848（9:16）· 可灵 4.5 text2video 480p</div>
+  </div>
+  <img src="frames/s5_zengsan.jpg" alt="赠伞 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.libtv.com/detail/fc0294eb44e2476e9230ec3399e707c9</div>
+      <div><b>彩色实测</b><br>33.0%（暖色 32.4%）</div>
+      <div><b>平均明度</b><br>L*=45.3</div>
+      <div><b>证据等级</b><br>A（实看 + 作者自述）</div>
+      <div><b>参考片</b><br><span class="tag yes">是</span>（只作竖屏可行性参考）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>规格完全对上</b>：9:16 原生竖构图 + 45 秒 + 一镜到底的水墨武侠，是可灵 4.5 竖屏能力的现成证据。</li>
+          <li><b>“一点红”逻辑成立</b>：整片黑白灰里只有那把朱红伞是彩色，观众记住的正是“那一点红”——和我们的朱砂点睛同源。</li>
+          <li><b>场景是窄巷</b>：石板路、老墙、屋檐、灯笼，竖构图用高低差（飞檐/蹲下）制造层次，正是我们 9:16 规范的解法。</li>
+          <li><b>水墨+纸白底</b>，没有 3D 打光感。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>彩色 33.0%</b>：朱红伞面积过大，加上夕照金黄，超出 ≤15% 一倍以上；我们需要“伞是红的，天还是纸白的”。</li>
+          <li><b>人物写实</b>：小男孩脸部接近真人三维，眼睛有高光，触碰了“不做成真人皮肤”的红线。</li>
+          <li><b>运镜是特效大片</b>：俯冲、大远景、墨龙翻卷，我们要 80% 固定机位。</li>
+          <li><b>分辨率只有 480×848</b>：可灵竖屏直出的实际上限，交付 1080×1920 需要超分或分镜重绘，画质会掉。</li>
+          <li><b>气质是“侠”</b>（热血、悲悯），不是“萌怪日常”的荒诞喜剧。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 8 -->
+<div class="card">
+  <div class="card-hd">
+    <div class="rank">08 · 匹配分 4/12 · 墨色控制的天花板（可灵 4.5 直出）</div>
+    <h3>《光影之间》</h3>
+    <div class="mini">LibTV · 187****0103 · 2026-12-17 · 45.0 秒 · 1888×1072 · 可灵 4.5 · 一镜到底</div>
+  </div>
+  <img src="frames/s4_guangyingzhijian.jpg" alt="光影之间 关键帧拼图">
+  <div class="body">
+    <div class="meta">
+      <div class="wide"><b>链接</b><br>https://www.libtv.com/detail/4240412f8f5b43b2ad26b3c745cce6d4</div>
+      <div class="wide"><b>抖音同源</b><br>https://v.douyin.com/tO4QbsCwuDo/（短链可解析，作品页需登录）</div>
+      <div><b>彩色实测</b><br><b>0.1%</b>（全片仅 1 帧出现 0.2%）</div>
+      <div><b>平均明度</b><br>L*=80.1（纸白底）</div>
+      <div><b>证据等级</b><br>A（实看 + 作者自述）</div>
+      <div><b>参考片</b><br><span class="tag yes">是</span>（墨色/纸白上限）</div>
+    </div>
+    <div class="two">
+      <div class="box">
+        <h4>风格匹配点</h4>
+        <ul>
+          <li><b>实测彩色 0.1%、明度 L*=80.1</b>：这是我们能找到的最极端的“墨黑+纸白”——45 秒整片没有一处彩色，底色始终是纸白。</li>
+          <li><b>墨块+飞白+书法</b>：暗部全靠墨的浓淡与飞白，不靠渐变；大字毛笔书法直接进画面，和我们“字幕即画面元素”的做法一致。</li>
+          <li><b>可灵 4.5 直出 45 秒</b>：证明模型能整片守住单色体系不跑色，这是最关键的可行性证据。</li>
+          <li><b>情绪靠留白</b>：大量空镜、大面积白纸，节奏是“停—动—停”。</li>
+        </ul>
+      </div>
+      <div class="box diff">
+        <h4>与我们设计的差异</h4>
+        <ul>
+          <li><b>没有勾线</b>：全片是墨块与飞白，没有 4–6px 外轮廓骨架，形态靠墨团边界，属于“写意水墨”而非“线描”。</li>
+          <li><b>角色写实</b>：光头剑客有明确的人体结构与肌肉，不是墨块小妖。</li>
+          <li><b>没有日常场景</b>：战场、荒野、瀑布，没有巷、铺、堂屋的器物密度。</li>
+          <li><b>节奏相反</b>：靠快速墨爆与镜头甩动制造张力，我们要固定机位 + 2–3 秒短镜的“慢”。</li>
+          <li><b>16:9 横构图</b>，且大量横向墨迹，竖屏裁切会切掉动作主体。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2>4. 看过但不入选（避免重复检索）</h2>
+<table>
+<thead><tr><th>作品</th><th>平台/链接</th><th>实测彩色</th><th>不入选原因</th></tr></thead>
+<tbody>
+<tr><td>《灶神记》（上美影风格 AI）</td><td>B 站 BV14xWJ68EuP</td><td class="num">22.5%</td><td>平涂+单线勾边+灶台堂屋民俗器物，画法很近；但人物写实、4 分 36 秒、彩色超线，且是“上美影致敬”而非原创萌怪。</td></tr>
+<tr><td>《胡仙》（上美影风格剪纸）</td><td>B 站 BV1FRhD64EH4</td><td class="num">27.8%</td><td>剪纸/皮影质感、狐仙题材，但配色高饱和（红绿蓝），是“纸工艺”不是“线描水墨”。</td></tr>
+<tr><td>《八仙过海》（AI 水墨）</td><td>B 站 BV1rtU7zoEkN</td><td class="num">16.9%</td><td>接近阈值，但为数字绘景+浓彩，无勾线骨架；角色是神话人物。</td></tr>
+<tr><td>《送别》（AI 水墨）</td><td>B 站 BV1ArUZz3Eqz</td><td class="num">12.2%</td><td>彩色合规、留白好，但 GPT-6.3 Astra 生成，非视频模型直出；人物写实，且播放量仅 33（样本弱）。</td></tr>
+<tr><td>《纸娘子》（纸人+朱砂）</td><td>B 站 BV1VxyZz2EL1</td><td class="num">9.0%</td><td>题材（纸人、朱砂、纸扎铺）几乎命中，但成片是写实电影质感，画面暗，完全不是 2D 线描。</td></tr>
+<tr><td>《棺床》（国风志怪 AI）</td><td>B 站 BV1PASwzXE4j</td><td class="num">10.9%</td><td>志怪气质对，但是 3D 卡通渲染，非平面。</td></tr>
+<tr><td>《纸僧》（民间故事 AI）</td><td>B 站 BV1FYkvzdEKy</td><td class="num">28.6%</td><td>纸人题材、2D 赛璐璐，但画风偏日式动漫，彩色偏高。</td></tr>
+<tr><td>《可灵+古风水墨》（41s）</td><td>B 站 BV1irSAz1Ein</td><td class="num">10.2%</td><td>同为可灵生成、彩色低，但是厚涂数字插画风（云海、虎、剑气），没有平涂与留白。</td></tr>
+<tr><td>《雨巷》（中国风短片）</td><td>B 站 BV1BE411W7At</td><td class="num">56.6%</td><td>“老巷”题材命中，但色彩浓艳、写实动画，与水墨体系无关。</td></tr>
+<tr><td>《施孤夜》（AIGC 国潮）</td><td>灵芽社区 w12840278yk</td><td class="num">—</td><td>潮汕中元民俗 + 国潮，但封面为写实真人质感、5 分 20 秒；作品页需登录，未取到正片（待核实）。</td></tr>
+</tbody>
+</table>
+
+<h2>5. 检索过程与可达性记录</h2>
+<div class="note">
+  <b>已跑通的来源</b>
+  <ul>
+    <li><b>LibTV 挑战赛 9006（119 条）</b>：本地记录 <code>data/libtv/challenge_9006_records.jsonl</code>，按“黑白/线稿/水墨/2D + 日常/治愈/民俗志怪”筛出 20 条候选，再实看抽帧 12 条。视频直链取自记录的 <code>media.final_output</code>，参数取自 <code>video_params</code>。</li>
+    <li><b>B 站公开 API</b>：<code>api.bilibili.com/x/web-interface/search/type</code>（匿名 buvid 指纹，未登录、未签名伪造），共 27 组关键词、437 条结果，按 15–180 秒 + 题材收敛到 19 条并下载 360p 逐帧实看。</li>
+    <li><b>关键词</b>：水墨动画、水墨动画短片、纸扎 动画/短片、线描/白描 动画、志怪 短片、民俗 动画、国风水墨 短片、AI 水墨动画、中式志怪 动画、剪纸动画、版画 动画、美术片 风格 AI、黑白 线稿 动画、水墨 竖屏、国风 竖屏 动画、纸人 竖屏、妖怪 日常 动画、上美影 风格 短片、小妖怪 水墨、民间故事 动画 水墨、水墨 纸 动画、水墨 治愈、水墨 单元剧、墨 小妖、水墨 搞笑 动画等。</li>
+    <li><b>抖音</b>：短链 <code>v.douyin.com</code> 可 302 解析到作品页（aweme_id 可见），但分享页 <code>_ROUTER_DATA</code> 内 <code>videoInfoRes.item_list</code> 为 null，取不到播放页内容 → <b>内容层不可达</b>（不实现签名绕过）。</li>
+  </ul>
+  <b>不可达 / 未取到</b>
+  <ul>
+    <li><b>小红书</b>：搜索接口返回 <code>{"code":-101,"msg":"无登录信息"}</code>；短链可解析到笔记页，但正文需登录 → 标注不可达。</li>
+    <li><b>Vimeo</b>：<code>curl</code> 5 秒超时、<code>http_code=000</code>，本环境不可达。</li>
+    <li><b>Bing</b>：可访问（<code>cn.bing.com</code> 200），但中文查询返回百科/图库类结果，无可用视频案例，故改用 B 站 API 作为主检索面。</li>
+    <li><b>站酷</b>：首页可访问，站内搜索仅返回壳页面，未取到作品列表 → 待核实。</li>
+  </ul>
+</div>
+
+<h2>6. 方法与局限</h2>
+<ul>
+  <li><b>彩色占比的算法</b>：每片在时间轴上等距抽 5–6 帧 → 转 CIELAB → 统计 <code>C*&gt;18</code> 的像素占比取均值。选 18 是因为宣纸米白 <code>#F1E8D8</code> 的 C*≈10、赭石 C*≈25、朱砂 C*≈45：阈值低于 15 会把纸底色误判成彩色，高于 25 会漏掉赭石。该口径与规范里“彩色像素占比 ≤15%”的直觉一致，但**不是逐帧精确值**，只用于横向比较。</li>
+  <li><b>抽样局限</b>：长片（5–6 分钟）只抽 6 帧，可能漏掉局部彩色段落；因此长片的彩色数字偏“低”，不宜直接与 45 秒短片比精度。</li>
+  <li><b>“实看”的定义</b>：A 级＝本次确实下载成片并抽帧观察（覆盖全时间轴）+ 读到作者自述；B 级＝抽帧实看但作者信息只有标题/一句话；C 级＝只有封面或单一来源，未入表。</li>
+  <li><b>没有做的</b>：没有调用任何付费生成；没有绕过登录/付费墙/DRM；没有复制创作者完整提示词（LibTV 案例只取公开描述与参数，不搬 prompt 原文）。</li>
+</ul>
+
+<footer>
+  文件位置：<code>style_refs/style_ref_report.html</code>（本报告）、<code>style_refs/frames/</code>（8 组关键帧拼图）、<code>style_refs/clips/</code>（3 条 10 秒低码率样片，仅内部比对）。<br>
+  所有素材版权归原作者；样片仅用于内部视觉比对，不再分发、不二次发布。
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+样片来源与使用限制 / Sample clips: sources & restrictions
+============================================================
+用途：仅供内部视觉比对（与《纸扎巷 7 号》画风对标）。不再分发、不二次发布、不商用。
+处理方式：从原片截取 10 秒，缩放至高 540，CRF 30 重编码，去掉音轨（低码率比对用）。
+截取时间点与原始链接见下。版权归原作者所有。
+
+1) ref01_guangyingzhijian_kling45_ink_10s.mp4
+   原片：《光影之间》／作者 187****0103 ／可灵 4.5 ／45.0s ／1888x1072
+   平台：LibTV  https://www.libtv.com/detail/4240412f8f5b43b2ad26b3c745cce6d4
+   抖音同源（需登录）：https://v.douyin.com/tO4QbsCwuDo/
+   截取：原片第 6–16 秒 ｜ 实测彩色占比 0.1%（LAB C*>18）
+   参考理由：全片墨黑+纸白、无彩色的上限样本（墨色控制）
+
+2) ref02_longxumian_kling45_gongbi_10s.mp4
+   原片：《龙须面》／作者 章鱼小丸子 ／可灵 4.5 ／45.0s ／1696x960
+   平台：LibTV  https://www.libtv.com/detail/8da6faff275c43b2a4229bdccd7fc0a3
+   抖音同源（需登录）：https://v.douyin.com/8IJaoiClrrM/
+   截取：原片第 10–20 秒 ｜ 实测彩色占比 62.1%
+   参考理由：工笔勾线 + 宣纸颗粒 + 老巷面摊/青花碗等民俗器物（笔法与材质）
+
+3) ref03_zengsan_kling45_vertical_ink_10s.mp4
+   原片：《赠伞》（LibTV 作品名「画布 1」）／作者 硅基观察员 ／可灵 4.5 ／45.0s ／480x848 (9:16)
+   平台：LibTV  https://www.libtv.com/detail/fc0294eb44e2476e9230ec3399e707c9
+   小红书同源（需登录）：https://xhslink.com/o/5f0jg0aik6B
+   截取：原片第 4–14 秒 ｜ 实测彩色占比 33.0%
+   参考理由：现有唯一「9:16 + 45 秒 + 水墨 + 朱红点睛」的竖屏样本（画幅可行性）
+
+检索与实测日期：2026-12-22
+完整报告：../style_ref_report.html
